@@ -6,7 +6,7 @@ Det hjälper oss att hålla ihop beteende och upplevelse mellan olika applikatio
 Designsystemet är idag främst inriktat för ersättningssystem, men potential finns för mer generell användning om intresse finns.
 
 ## Ursprung
-Komponentkartan började som ett sätt att få upp tempo inför utveckling av ett nytt system inom projekt för ersättning inom vårdområdet.
+Komponentkartan började som ett sätt att få upp tempo inför utveckling av ett nytt vårdersättningssystem, men har sedan vuxit till ett mer generellt designsystem. Det sker ett levande arbete med att utveckla, generalisera och lägga till fler delar.
 
 ## Vem använder komponentkartan idag?
 _I produktion_<br>
