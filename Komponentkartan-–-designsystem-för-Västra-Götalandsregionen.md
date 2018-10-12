@@ -18,7 +18,7 @@ Vårdval Rehab<br>
 Privera<br>
 
 ## Ta kontakt
-Om du har förbättringsförslag kan du vända dig till Komponentkartans designråd som för tillfället består av:
-Johanna Braaf (johanna.braaf@inuse.se)
-Louise Broo (louise.broo@inuse.se)
-Rebecca Hallqvist (rebecca.hallqvist@inuse.se)
+Om du har förbättringsförslag kan du vända dig till Komponentkartans designråd som för tillfället består av:<br>
+Johanna Braaf (johanna.braaf@inuse.se)<br>
+Louise Broo (louise.broo@inuse.se)<br>
+Rebecca Hallqvist (rebecca.hallqvist@inuse.se)<br>
