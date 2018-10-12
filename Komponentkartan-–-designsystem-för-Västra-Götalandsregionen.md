@@ -1,6 +1,6 @@
 Komponentkartan är ett designsystem av komponenter för Västra Götalandsregionen. Det hjälper utvecklingsteam att snabbt bygga upp webbaserade system med hjälp av färdiga och kvalitetskontrollerade komponenter.
 
-##Användbarhet och tillgänglighet
+## Användbarhet och tillgänglighet
 Det hjälper oss att hålla ihop beteende och upplevelse mellan olika applikationer, vilket är en förutsättning för god användbarhet och för att undvika onödig friktion vid byte mellan Västra Götalandregionens olika applikationer. Komponenterna utvecklas för att följa WCAG 2.1 nivå AA, vilket är lagkrav för offentliga verksamheters webbsidor. Att använda sig av komponentbibliokeket innebär därför att stor del av arbetet med tillgänglighet kan återanvändas.
 
 Designsystemet är idag främst inriktat för ersättningssystem, men potential finns för mer generell användning om intresse finns.
