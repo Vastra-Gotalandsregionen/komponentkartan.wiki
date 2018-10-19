@@ -1,4 +1,4 @@
-# Komponentkartan – designsystem för Västra Götalandsregionen
+# Komponentkartan – ett designsystem för Västra Götalandsregionen
 Komponentkartan är ett designsystem av komponenter för Västra Götalandsregionen. Det hjälper utvecklingsteam att snabbt bygga upp webbaserade system med hjälp av färdiga och kvalitetskontrollerade komponenter som hålls uppdaterade över tid.
 
 ## Användbarhet och tillgänglighet
