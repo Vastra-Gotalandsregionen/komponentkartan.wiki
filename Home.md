@@ -11,14 +11,17 @@ Komponentkartan började som ett sätt att få upp tempo inför utveckling av et
 
 ## Vem använder komponentkartan idag?
 _I produktion_<br>
-Ivard<br><br>
+Ivard<br>
+Vårdval Vårdcentral<br><br>
 
 _Under utveckling_<br>
-Vårdval Vårdcentral<br>
 Vårdval Rehab<br>
 Privera<br>
 
 ## Ta kontakt
+Vid allmänna frågor ang. Komponentkartan kontakta gärna:<br>
+Mari Staxgård (mari.staxgard@vgregion.se)<br><br>
+
 Om du har förbättringsförslag kan du vända dig till Komponentkartans designråd som för tillfället består av:<br>
 Johanna Braaf (johanna.braaf@inuse.se)<br>
 Louise Broo (louise.broo@inuse.se)<br>
