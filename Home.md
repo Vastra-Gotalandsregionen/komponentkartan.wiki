@@ -23,7 +23,7 @@ Vårdval Rehab<br>
 Privera<br>
 
 ## Ta kontakt
-Vid allmänna frågor ang. Komponentkartan kontakta gärna:<br>
+Vid allmänna frågor angående Komponentkartan, kontakta gärna:<br>
 Mari Staxgård (mari.staxgard@vgregion.se)<br><br>
 
 Om du har förbättringsförslag kan du vända dig till Komponentkartans designråd som för tillfället består av:<br>
