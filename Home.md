@@ -7,6 +7,7 @@ Komponentkartan hjälper oss att hålla ihop beteende och upplevelse mellan olik
 VGR:s webbplatser och applikationer skall uppnå kraven på tillgänglighet i EN301549, vilket innefattar WCAG nivå AA. Detta är krav för offentliga webbplatser enligt Webbtillgänglighetsdirektivet som trädde i kraft den 23:e september 2018. Komponenterna är utformade i enlighet med WCAG 2.1 nivå AA och gör att stor del av tillgänglighetsanpassningen är inbyggd och kan återanvändas. Implementatören behöver också se till att komponenten implementeras på ett sätt som uppfyller kraven och att respektive sida fungerar i enlighet med kraven.
 
 Vi i designrådet siktar på att stärka dokumentationen kring komponenterna, hur de är tänkta att användas och hur de inte kan användas. Med detta sagt, behöver respektive team ansvara för sin interaktionsdesign och se till att den kompetensen finns i teamet.
+
 Mer information finns på https://www.funka.com/lagar-och-regler/webbtillganglighetsdirektivet/ samt https://webbriktlinjer.se/wcag/
 
 ## Ursprung
