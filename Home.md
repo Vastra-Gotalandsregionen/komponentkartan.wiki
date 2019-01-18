@@ -27,6 +27,7 @@ Vid allmänna frågor angående Komponentkartan, kontakta gärna:<br>
 Mari Staxgård (mari.staxgard@vgregion.se)<br><br>
 
 Om du har förbättringsförslag kan du vända dig till Komponentkartans designråd som för tillfället består av:<br>
-Johanna Braaf (johanna.braaf@inuse.se)<br>
+Torin Williams (torin.williams@inuse.se)<br>
 Louise Broo (louise.broo@inuse.se)<br>
 Rebecca Hallqvist (rebecca.hallqvist@inuse.se)<br>
+Niknam Moslehi (niknam.moslehi@inuse.se)
