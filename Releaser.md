@@ -12,3 +12,4 @@ Det som kommer att ingå i de olika versionerna är ännu inte beslutat, men ned
 
 
 ### Version 6
+* Angular 8.0
