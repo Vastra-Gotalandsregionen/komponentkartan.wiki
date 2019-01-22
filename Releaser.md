@@ -13,6 +13,8 @@ Det som kommer att ingå i de olika versionerna är ännu inte beslutat, men ned
 * En mer kompakt lista för fall då man inte ska expandera ett kort
 * Komponent för att kommentera på kort
 * Deklarativ radio group
+
+
 **OBS detta är en uppskattning**
 
 ### Version 6
@@ -21,4 +23,6 @@ Det som kommer att ingå i de olika versionerna är ännu inte beslutat, men ned
 * Uppdaterat beteende för sticky header 
 * Ökad flexibilitet i kolumnavstånd i listor
 * Angular 8.0
+
+
 **OBS detta är en uppskattning**
