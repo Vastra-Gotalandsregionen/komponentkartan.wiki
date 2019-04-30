@@ -3,10 +3,13 @@ Komponentkartan kommer släppas i major-version fyra gånger per år, förutsatt
 
 ## Planerade släpp
 Under 2019 har följande datum satt för release av major-versioner
-* Version 5: 20 mars 2019
-* Version 6: 22 maj 2019
+* Version 5: 20 mars 2019 - _utebliven_
+* Version 5: 22 maj 2019 - **planerad**
 
 Det som kommer att ingå i de olika versionerna är ännu inte beslutat, men nedan finns en beskrivning av funktionalitet som troligtvis kan komma med i de släpp vi planerat under våren 2019. 
+
+## Test för release 5
+Inför major-realese den 22 maj kommer manuella utforskande tester att utgöra regressionstester inför realese och endast uppenbara fel/buggar kommer att upptäckas.
 
 ### Version 5
 * Förbättringar i felmeddelande, eventuellt en egen komponent för felmeddelanden
@@ -14,13 +17,13 @@ Det som kommer att ingå i de olika versionerna är ännu inte beslutat, men ned
 * Komponent för att kommentera på kort
 * Deklarativ radio group
 * Rättning av buggar
+* Deklarativ header menu
+* WCAG-anpassning av header menu
 
 
 **OBS detta är en uppskattning**
 
 ### Version 6
-* WCAG-anpassning av header menu
-* Deklarativ header menu
 * Uppdaterat beteende för sticky header 
 * Ökad flexibilitet i kolumnavstånd i listor
 * Angular 8.0
