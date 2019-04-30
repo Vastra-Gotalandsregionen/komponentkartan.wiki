@@ -24,8 +24,8 @@ Privera<br>
 
 ## Ta kontakt
 Vid allmänna frågor angående Komponentkartan, kontakta gärna:<br>
-Johanna Braaf (johanna.braaf@vgregion.se)<br><br>
-Jonas Broström (jonas.brostrom@vgregion.se
+Johanna Braaf (johanna.braaf@vgregion.se)<br>
+Jonas Broström (jonas.brostrom@vgregion.se<br><br>
 
 Om du har förbättringsförslag kan du vända dig till Komponentkartans designråd som för tillfället består av:<br>
 Torin Williams (torin.williams@inuse.se)<br>
