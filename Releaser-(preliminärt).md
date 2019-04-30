@@ -8,9 +8,6 @@ Under 2019 har följande datum satt för release av major-versioner
 
 Det som kommer att ingå i de olika versionerna är ännu inte beslutat, men nedan finns en beskrivning av funktionalitet som troligtvis kan komma med i de släpp vi planerat under våren 2019. 
 
-## Test för release 5
-Inför major-realese den 22 maj kommer manuella utforskande tester att utgöra regressionstester inför realese och endast uppenbara fel/buggar kommer att upptäckas.
-
 ### Version 5
 * Förbättringar i felmeddelande, eventuellt en egen komponent för felmeddelanden
 * En mer kompakt lista för fall då man inte ska expandera ett kort
@@ -20,8 +17,11 @@ Inför major-realese den 22 maj kommer manuella utforskande tester att utgöra r
 * Deklarativ header menu
 * WCAG-anpassning av header menu
 
-
 **OBS detta är en uppskattning**
+
+#### Test för release 5
+Inför major-realese den 22 maj kommer manuella utforskande tester att utgöra regressionstester inför realese och endast uppenbara fel/buggar kommer att upptäckas.
+
 
 ### Version 6
 * Uppdaterat beteende för sticky header 
