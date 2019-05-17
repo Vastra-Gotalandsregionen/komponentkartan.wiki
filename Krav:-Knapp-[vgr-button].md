@@ -1,0 +1,1 @@
+alla giltiga krav här
