@@ -26,8 +26,10 @@ Vilken visuell vikt som knapparna har skiljer sig främst mellan positiva och ne
   * Ikon och text
   * Endast text
   * Endast ikon (Ev bryta ut till egen knapp framåt)
+
+*Tillgänglighetskrav*
 * Knappen har rollen ”button”
-* Knappen har en ”accessible label”. Som standard beröknas det tillgängliga namnet från vilket textinnehåll som helst inom knappelementet. Kan dock också förses med aria-marked by eller aria-label.
+* Knappen har en ”accessible label”. Som standard räknas det tillgängliga namnet från vilket textinnehåll som helst inom knappelementet. Kan dock också förses med aria-marked by eller aria-label.
 * Om en beskrivning av knappens funktion är närvarande har knappelementet aria-described by inställt på ID för elementet som innehåller beskrivningen.
 * När den åtgärd som är associerad med en knapp inte är tillgänglig, har knappen aria-disabled inställd till true.
 * Om en knapp är disabled ska det fortfarande gå att fokusera på den.
