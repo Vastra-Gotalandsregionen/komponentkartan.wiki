@@ -11,8 +11,8 @@ Namnsättning av knappar
 
 Vilken visuell vikt som knapparna har skiljer sig främst mellan positiva och negativa fall. Genom att skapa visuell skillnad minskar vi felfall och ökar chansen i att hitta rätt snabbt. I de negativa fallen sätts det visuella fokuset på det alternativ som gör minst skada, exempelvis ”avbryt” medans i de positiva fallen ligger den visuella vikten på exempelvis ”spara”.
 
-# Krav
-## Primärknapp
+# Kravspecifikation
+### Primärknapp
 * Knappen följer tema.
 * Knappens bredd anpassas efter längden på texten. 
 * Knappens bredd styrs av texten:
@@ -35,13 +35,13 @@ Vilken visuell vikt som knapparna har skiljer sig främst mellan positiva och ne
 * När knappen är fokuserad ska den kunna aktiveras av space och enter.
 * Man ska via en readspeaker höra tillståndet på knappen och vad det står på den.
 
-## Sekundärknapp
+### Sekundärknapp
 * Samma acceptanskriterier som primärknapp.
 
-## Diskret knapp
+### Diskret knapp
 * Knappens bredd styrs av texten 10 px marginal på båda sidor oavsett brytgräns. 
 * Annars samma acceptanskriterier som primärknapp.
 
-## Textlänk
+### Textlänk
 * Textlänkens färg är inte systemspecifik.
 * Annars samma acceptanskriterier som primärknapp.
