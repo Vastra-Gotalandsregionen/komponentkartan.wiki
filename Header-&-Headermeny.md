@@ -31,7 +31,18 @@ VGRdekal får endast användas på färgerna röd, blå och grön. Länkar i hea
 * Det är möjligt att välja färg på initialerna. 
 * Det är möjligt att välja färg på bakgrunden till initialerna.
 
-
-WCAG!
+*Tillgänglighetskrav*
+* Space och enter öppnar dropdown.
+* Pil upp: Fokuserar föregående val i menyn.
+* Pil ner: Fokuserar nästa val i menyn.
+* Enter: Väljer det fokuserade valet och stänger menyn.
+* Space: Väljer det fokuserade valet och stänger menyn.
+* Esc: Stänger menyn utan att välja något och fokuserar på menyn.
+* Enter:
+  * När fokus är på menyval som har undermeny öppnas den och fokus placeras på första menyvalet i undermenyn
+* Space:
+  * När fokus är på menyval som har undermeny öppnas den och fokus placeras på första menyvalet i undermenyn
+* Tab går ur menyn och stänger den utan att välja
+* Innehållet går att läsa upp med skärmläsare
 
 
