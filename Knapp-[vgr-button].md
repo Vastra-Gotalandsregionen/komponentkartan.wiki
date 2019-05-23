@@ -28,6 +28,7 @@ Vilken visuell vikt som knapparna har skiljer sig främst mellan positiva och ne
   * Endast ikon (Ev bryta ut till egen knapp framåt)
 
 *Tillgänglighetskrav*
+* Space/Enter aktiverar knapp
 * Knappen har rollen ”button”
 * Knappen har en ”accessible label”. Som standard räknas det tillgängliga namnet från vilket textinnehåll som helst inom knappelementet. Kan dock också förses med aria-marked by eller aria-label.
 * Om en beskrivning av knappens funktion är närvarande har knappelementet aria-described by inställt på ID för elementet som innehåller beskrivningen.
