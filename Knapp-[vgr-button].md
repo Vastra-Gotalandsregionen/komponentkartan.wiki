@@ -13,7 +13,7 @@ Vilken visuell vikt som knapparna har skiljer sig främst mellan positiva och ne
 
 # Kravspecifikation
 ### Primärknapp
-* Knappen följer tema.
+* Knappen följer färgens tema.
 * Knappens bredd anpassas efter längden på texten. 
 * Knappens bredd styrs av texten:
 * 18 px marginal på båda sidor innan brytgräns. 
