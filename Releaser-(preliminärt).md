@@ -9,17 +9,16 @@ Under 2019 har följande datum satt för release av major-versioner
 Det som kommer att ingå i de olika versionerna är ännu inte beslutat, men nedan finns en beskrivning av funktionalitet som troligtvis kan komma med i de släpp vi planerat under våren 2019. 
 
 ### Version 5
-* Deklarativ radio group
+* Datepicker (bla. monthpicker försvinner och ersätts med en datepicker) *Breaking changes*
+* Deklarativ header menu *Breaking changes*
+* WCAG-anpassning av header menu *Breaking changes*
+* Byte av ikoner till font aweseome *Breaking changes*
 * Rättning av buggar
-* Deklarativ header menu
-* WCAG-anpassning av header menu
-* Datepicker (month och datepicker är sammanslagen till en)
 
-**OBS detta är en uppskattning**
+
 
 #### Test för release 5
 Inför major-realese den 22 maj kommer manuella utforskande tester att utgöra regressionstester inför realese och endast uppenbara fel/buggar kommer att upptäckas.
-
 
 ### Version 6
 * Fokus på lista
