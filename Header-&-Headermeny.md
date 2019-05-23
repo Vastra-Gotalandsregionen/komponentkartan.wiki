@@ -16,6 +16,7 @@ VGRdekal får endast användas på färgerna röd, blå och grön. Länkar i hea
 * Vid klick på header menu(se klickyta på bild nedan) öppnas header menu
   * Klickytan växer efter den inloggades namn med 20 px extra till vänster
   * I de fall den inloggades namn är kortade än "Inloggad som" så går klickytan 20 px extra till vänster om "Inloggad som"
+* Headermeny stängs vid val av menyalternativ och klick utanför meny
 * Headermenyn har sex olika tillstånd(se bild nedan):
   * Aktiv
   * Vald
@@ -29,6 +30,7 @@ VGRdekal får endast användas på färgerna röd, blå och grön. Länkar i hea
 * Det finns möjlighet att visuellt separera menyn med en linje
 * Det är möjligt att välja färg på initialerna 
 * Det är möjligt att välja färg på bakgrunden till initialerna 
+
 
 WCAG!
 
