@@ -44,12 +44,18 @@ Negativa fall:<br>
 * När knappen är fokuserad ska den kunna aktiveras av space och enter.
 * Man ska via en readspeaker höra tillståndet på knappen och vad det står på den.
 
+![Primary](https://user-images.githubusercontent.com/33897418/58331610-c8e1fd00-7e39-11e9-852d-1068839d76b2.png)
+
 ### Sekundärknapp
 * Samma acceptanskriterier som primärknapp.
+
+![Secondary](https://user-images.githubusercontent.com/33897418/58331612-c97a9380-7e39-11e9-8dc9-76eebd8d0f3d.png)
 
 ### Diskret knapp
 * Knappens bredd styrs av texten 10 px marginal på båda sidor oavsett brytgräns. 
 * Annars samma acceptanskriterier som primärknapp.
+
+![Discrete](https://user-images.githubusercontent.com/33897418/58331611-c97a9380-7e39-11e9-98ed-c12cddbaf55b.png)
 
 ### Textlänk
 * Textlänkens färg är inte systemspecifik.
