@@ -7,7 +7,7 @@ VGRdekal får endast användas på färgerna röd, blå och grön. Länkar i hea
 ![headerb](https://user-images.githubusercontent.com/33897418/58317078-58c18000-7e15-11e9-904d-3c3eddd31218.jpg)
 
 Klickyta för headermeny:<br>
-![Klickyta headermeny](https://user-images.githubusercontent.com/33897418/58317316-d38a9b00-7e15-11e9-8acd-a480f8c51644.png)
+<img width="215" alt="Skärmavbild 2019-05-24 kl  11 21 49" src="https://user-images.githubusercontent.com/33897418/58317500-282e1600-7e16-11e9-9673-ca3384aa4d41.png">
 
 # Kravspecifikation
 ### Header
