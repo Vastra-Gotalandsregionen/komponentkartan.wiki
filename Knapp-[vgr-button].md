@@ -1,18 +1,20 @@
 # Användningsområden
 Det finns olika nivåer av knappar för att minska misstag vid definitiva val och för att minska eller öka den visuella vikten vid fall där det finns andra valmöjligheter vid behov. För avbryt/spara -fall följs det logiska flödet med att dialogen eller ytan som är aktiv ”avslutas” med en slutsats, alltså spara. 
 
+Avbryt/spara – spara/avbryt:
 ![Spara-avbryt](https://user-images.githubusercontent.com/33897418/58312332-5fe39080-7e0b-11e9-9630-b82a698b87cc.jpg) 
-Avbryt/spara – spara/avbryt
+
 
 Namnsättning av knappar är viktig då de ska förmedla vad som händer och inte bara nej/ja som utan sin kontext tappar betydelse. När knappar, oavsett visuell vikt namnsätts ska det vara tydligt vad knappen gör i förhållande till kontexten, exempelvis ”avbryt/spara”. 
 
+Namnsättning av knappar:
 ![Namnsättning](https://user-images.githubusercontent.com/33897418/58312331-5fe39080-7e0b-11e9-9de2-e7178c9eb80d.jpg)
-Namnsättning av knappar
 
 Vilken visuell vikt som knapparna har skiljer sig främst mellan positiva och negativa fall. Genom att skapa visuell skillnad minskar vi felfall och ökar chansen i att hitta rätt snabbt. I de negativa fallen sätts det visuella fokuset på det alternativ som gör minst skada, exempelvis ”avbryt” medans i de positiva fallen ligger den visuella vikten på exempelvis ”spara”.
 
+Positiva fall:
 ![Positivt fall](https://user-images.githubusercontent.com/33897418/58312333-5fe39080-7e0b-11e9-97c1-70377f10ff4d.jpg)
-
+Negativa fall:
 ![Negativt fall](https://user-images.githubusercontent.com/33897418/58312334-5fe39080-7e0b-11e9-83ea-72138806a617.jpg)
 
 # Kravspecifikation
