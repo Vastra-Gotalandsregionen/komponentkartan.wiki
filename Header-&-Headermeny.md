@@ -1,6 +1,14 @@
 # Användningsområde
 VGRdekal får endast användas på färgerna röd, blå och grön. Länkar i header menu kan gå till sidor inom applikationen samt externa sidor. När header menu länkar ut till externa sidor rekommenderas att en ny flik öppnas i webbläsaren. 
 
+![headern](https://user-images.githubusercontent.com/33897418/58317063-4f381800-7e15-11e9-8fe4-534ab3bdc84d.jpg)
+![headerR](https://user-images.githubusercontent.com/33897418/58317051-4ba49100-7e15-11e9-87b2-91f34143e0f3.jpg)
+![headerg](https://user-images.githubusercontent.com/33897418/58317071-55c68f80-7e15-11e9-9fc2-5fa2b5c0ee22.jpg)
+![headerb](https://user-images.githubusercontent.com/33897418/58317078-58c18000-7e15-11e9-904d-3c3eddd31218.jpg)
+
+Klickyta för headermeny:<br>
+![Klickyta headermeny](https://user-images.githubusercontent.com/33897418/58317316-d38a9b00-7e15-11e9-8acd-a480f8c51644.png)
+
 # Kravspecifikation
 ### Header
 * Header har en fast höjd på 80 px.
