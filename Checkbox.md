@@ -15,6 +15,9 @@ Vertikal vs horisontell uppställning:<br>
 - Checkbox är 16x16 px innan brytgräns
 - Checkbox är 20x20 px efter brytgräns
 - Checkbox följer inte tema
+- Checkbox har aktiv, inaktiv, vald aktiv, vald inaktiv, fokusstates<br>
+<br>
+![Checkbox-States](https://user-images.githubusercontent.com/33897418/58942688-8811ae80-877e-11e9-9700-0fb7fc1bae77.jpg)<br>
 
 _Tillgänglighetskrav_
 - Space/enter ändrar status på checkbox
