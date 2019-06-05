@@ -22,11 +22,13 @@ _Tillgänglighetskrav_
 - Space/enter ändrar status på checkbox
 - Checkbox har tabstop på gruppen (checkbox + label läses upp av narrator)
 - Det tabstop finns på inaktiv checkbox
-- Checkbox har rollen "checkbox"
-- Checkbox har en "accessible label"(tillgänglighetsbenämning), rekommenderat också med tillhörande synlig text med en "aria-labelledby".
-- När en checkbox är vald är "aria-checked"="true".
-- När en checkbox inte är vald är "aria-checked"="false".
+- Checkbox har en intern div vars roll är satt till checkbox.
+- Förutom rollen så används attributen: 
+  - attr.aria-disabled (inaktiv/aktiv)
+  - attr.aria-checked (kryssad/ej ikryssad)
+  - attr.aria-labelledby
 - If a set of checkboxes is presented as a logical group with a visible label, the checkboxes are included in an element with role group that has the property aria-labelledby set to the ID of the element containing the label.
 - If the presentation includes additional descriptive static text relevant to a checkbox or checkbox group, the checkbox or checkbox group has the property aria-describedby set to the ID of the element containing the description.
 <br>
+
 ![Checkbox-States](https://user-images.githubusercontent.com/33897418/58943138-6a911480-877f-11e9-99f5-84227948e369.jpg)
