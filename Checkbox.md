@@ -1,6 +1,6 @@
 # Användningsområden
-Checkbox används vid tillfällen där användaren kan göra ett eller flera val som oftast inte är obligatoriska i sin kontext. 
-<br>
+Checkbox används vid tillfällen där användaren kan göra ett eller flera val som oftast inte är obligatoriska i sin kontext. Checkboxar kan leva för sig själv och i andra sammanhang, exempelvis dropdown select och modal.
+<br><br>
 Vid mindre än 5 alternativ är det att föredra att använda checkboxar istället för en dropdown.<br>
 <br>
 Få alternativ:<br>
@@ -23,9 +23,9 @@ _Tillgänglighetskrav_
 - Checkbox har tabstop på gruppen (checkbox + label läses upp av narrator)
 - Det tabstop finns på inaktiv checkbox
 - Checkbox har rollen "checkbox"
-- The checkbox has an accessible label, preferably provided by a visible label associated using aria-labelledby.
-- When checked, the checkbox element has state aria-checked set to true.
-- When not checked, it has state aria-checked set to false.
+- Checkbox har en "accessible label"(tillgänglighetsbenämning), rekommenderat också med tillhörande synlig text med en "aria-labelledby".
+- När en checkbox är vald är "aria-checked"="true".
+- När en checkbox inte är vald är "aria-checked"="false".
 - If a set of checkboxes is presented as a logical group with a visible label, the checkboxes are included in an element with role group that has the property aria-labelledby set to the ID of the element containing the label.
 - If the presentation includes additional descriptive static text relevant to a checkbox or checkbox group, the checkbox or checkbox group has the property aria-describedby set to the ID of the element containing the description.
 <br>
