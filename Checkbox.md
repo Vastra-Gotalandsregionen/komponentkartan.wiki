@@ -17,7 +17,6 @@ Vertikal vs horisontell uppställning:<br>
 - Checkbox följer inte tema
 - Checkbox har aktiv, inaktiv, vald aktiv, vald inaktiv, fokusstates<br>
 <br>
-![Checkbox-States](https://user-images.githubusercontent.com/33897418/58942688-8811ae80-877e-11e9-9700-0fb7fc1bae77.jpg)<br>
 
 _Tillgänglighetskrav_
 - Space/enter ändrar status på checkbox
@@ -29,5 +28,5 @@ _Tillgänglighetskrav_
 - When not checked, it has state aria-checked set to false.
 - If a set of checkboxes is presented as a logical group with a visible label, the checkboxes are included in an element with role group that has the property aria-labelledby set to the ID of the element containing the label.
 - If the presentation includes additional descriptive static text relevant to a checkbox or checkbox group, the checkbox or checkbox group has the property aria-describedby set to the ID of the element containing the description.
-
-
+<br>
+![Checkbox-States](https://user-images.githubusercontent.com/33897418/58942884-ed659f80-877e-11e9-81e7-739594e57b98.jpg)
