@@ -1,9 +1,14 @@
 # Användsningsområden
 Checkbox används vid tillfällen där användaren kan göra ett eller flera val som oftast inte är obligatoriska i sin kontext. 
-Vid mindre än 5 alternativ som en användare kan välja mellan är det att föredra att använda checkbox istället för en dropdown.
+<br>
+Vid mindre än 5 alternativ är det att föredra att använda checkboxar istället för en dropdown.<br>
+<br>
+Få alternativ:<br>
 ![Dropdown-Checkbox](https://user-images.githubusercontent.com/33897418/58937937-17fe2b00-8774-11e9-9dc7-c74b2719a5ba.jpg)<br>
 
-För tydligare tillhörighet skall checkbox sammanställas vertikalt och inte horisontellt.
+För tydligare tillhörighet skall checkbox sammanställas vertikalt och inte horisontellt.<br>
+
+Vertikal vs horisontell uppställning:<br>
 ![Vertikal-Horisontell](https://user-images.githubusercontent.com/33897418/58937938-17fe2b00-8774-11e9-80fa-63ed80c6549a.jpg)<br>
 
 # Kravspecifikation
