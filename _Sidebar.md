@@ -4,7 +4,7 @@
 [Arbetsprocess - Branchstrategi](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Arbetsprocess---Branchstrategi)<br>
 
 # Komponenter
-[Knapp](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Knapp-%5Bvgr-button%5D)<br>
+[Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
 [Header & Headermeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Header-&-Headermeny)<br>
-[Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)
+[Knapp](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Knapp-%5Bvgr-button%5D)<br>
 ***
