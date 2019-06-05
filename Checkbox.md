@@ -29,4 +29,4 @@ _Tillgänglighetskrav_
 - If a set of checkboxes is presented as a logical group with a visible label, the checkboxes are included in an element with role group that has the property aria-labelledby set to the ID of the element containing the label.
 - If the presentation includes additional descriptive static text relevant to a checkbox or checkbox group, the checkbox or checkbox group has the property aria-describedby set to the ID of the element containing the description.
 <br>
-![Checkbox-States](https://user-images.githubusercontent.com/33897418/58942930-00786f80-877f-11e9-8d33-1629577e74ca.jpg)
+![Checkbox-States](https://user-images.githubusercontent.com/33897418/58943138-6a911480-877f-11e9-99f5-84227948e369.jpg)
