@@ -6,5 +6,7 @@ En timme i veckan deltar en utvecklare från varje team(Vårdvalstemet, KV och P
 ### UX-möten
 Två timmar i veckan deltar UX designers från respektive projekt där vi diskuterar designrelaterade frågor där beslut dokumenteras i github, vad som händer i respektive projekt, vad som kommer i respektive projekt framåt och generella mönster. 
 
+Det diskuteras också eventuella nya komponenter som ska finnas i biblioteket och ser över respektive applikation om den nya komponenten behövs i biblioteket, om komponenten är systemspecifik eller om det går att uppfylla samma behov med befintliga komponenter.
+
 
 
