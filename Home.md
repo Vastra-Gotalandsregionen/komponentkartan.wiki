@@ -31,4 +31,3 @@ Om du har förbättringsförslag kan du vända dig till Komponentkartans designr
 Torin Williams (torin.williams@inuse.se)<br>
 Louise Broo (louise.broo@inuse.se)<br>
 Rebecca Hallqvist (rebecca.hallqvist@inuse.se)<br>
-Niknam Moslehi (niknam.moslehi@inuse.se)
