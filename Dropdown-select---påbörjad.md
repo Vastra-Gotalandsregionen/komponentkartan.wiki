@@ -96,6 +96,6 @@ _Tillgänglighetskrav_
 
 - Skärmläsaren läser alternativets text, dess status (valt, inte valt) och dess position i listan, respektive totalt antal "X av Y".
 
-
+![Dropdowns](https://user-images.githubusercontent.com/33897418/60433941-4867a680-9c06-11e9-92ee-acbb6293b423.jpg)
 
 
