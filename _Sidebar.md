@@ -1,8 +1,8 @@
 # Information
 [Information om designsystem](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Inspiration-om-designsystem)<br>
 [Releaser](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Releaser-(prelimin%C3%A4rt))<br>
-[Arbetsprocess - Branchstrategi](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Arbetsprocess---Branchstrategi)<br>
 [Generell arbetsprocess](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Generell-arbetsprocess)<br>
+[Arbetsprocess - Branchstrategi](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Arbetsprocess---Branchstrategi)<br>
 
 # Komponenter
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
