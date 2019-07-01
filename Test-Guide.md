@@ -1,10 +1,10 @@
 # Beskrivning
-Det är beslutat att innan en features släpps måste den först bli accepterad och testad. Detta betyder att QA behöver utföra tester readn på feature branch-nivå för vardera story. Detta för att minimera risker vid publicering men även att minska antalet minor releases som utförs.
+Det är beslutat att innan en features släpps måste den först bli accepterad och testad. Detta betyder att QA behöver utföra tester refsn på feature branch-nivå för vardera story. Detta för att minimera risker vid publicering men även att minska antalet minor releases som utförs.
 
 # Table Of Contents
 
 
-# Prerequisite
+# Nödvändig förutsättning
 Användaren behöver följande för att kunna påbörja testning på branches:
 
 - [ ] [VS Code](https://code.visualstudio.com/download)
@@ -13,7 +13,7 @@ Användaren behöver följande för att kunna påbörja testning på branches:
 
 # Arbeta på branches
 
-### Skapa lokal kopia
+## Skapa lokal kopia
 - [ ] Skapa en mapp: _C:/repository_.
 - [ ] Öppna VS Code och tryck på "File" uppe till vänster, välj "Open Folder"
 - [ ] Markera _C:/repository_ och tryck "Välj mapp"
@@ -27,3 +27,11 @@ Nu när du har skapat mapp för repository, behöver du skapa en kopia av repot,
 Du ska nu vara redo för att arbeta på lokala branches. För att verifiera, kan vi testa genom att öppna sidan lokalt:
 - [ ] Öppna terminalen och skriv `npm run start`.
 
+## Arbeta med feature-branches
+Du har nu allt som behövs för att jobba med feature branches.
+
+Namnet på feature-branchen ska finnas på storyn i pivotal.
+
+- [ ] Öppna terminalen
+- [ ] Skriv `npm fetch`
+- [ ] Skriv `npm checkout [namn-på-feature-branch]`
