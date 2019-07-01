@@ -1,5 +1,4 @@
-# Beskrivning
-Det är beslutat att innan en features släpps måste den först bli accepterad och testad. Detta betyder att QA behöver utföra tester refsn på feature branch-nivå för vardera story. Detta för att minimera risker vid publicering men även att minska antalet minor releases som utförs.
+Det är beslutat att innan en features släpps måste den först bli accepterad och testad. Detta betyder att QA behöver utföra tester redan på en feature branch-nivå för vardera story. Detta för att minimera risker vid publicering men även att minska antalet minor releases som utförs.
 
 # Table Of Contents
 1. [Nödvändig förutsättning](#nödvändig-förutsättning)
