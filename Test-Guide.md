@@ -2,10 +2,10 @@
 Det är beslutat att innan en features släpps måste den först bli accepterad och testad. Detta betyder att QA behöver utföra tester refsn på feature branch-nivå för vardera story. Detta för att minimera risker vid publicering men även att minska antalet minor releases som utförs.
 
 # Table Of Contents
-
+### [Nödvändig förutsättning](#Nödvändig förutsättning)
 
 # Nödvändig förutsättning
-Användaren behöver följande för att kunna påbörja testning på branches:
+Användaren behöver följande för att kunna påbörja testning på branches. Installera om något av följande saknas:
 
 - [ ] [VS Code](https://code.visualstudio.com/download)
 - [ ] [node](https://nodejs.org/en/download/)
