@@ -6,7 +6,7 @@
 
 # Komponenter
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
-[Header & Headermeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Header-&-Headermeny)<br>
+[Header & Headermenu](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Header-&-Headermenu)<br>
 [Button](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Button)<br>
 [Dropdown select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-select)<br>
 ***
