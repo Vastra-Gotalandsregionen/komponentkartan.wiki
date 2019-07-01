@@ -1,0 +1,29 @@
+# Beskrivning
+Det är beslutat att innan en features släpps måste den först bli accepterad och testad. Detta betyder att QA behöver utföra tester readn på feature branch-nivå för vardera story. Detta för att minimera risker vid publicering men även att minska antalet minor releases som utförs.
+
+# Table Of Contents
+
+
+# Prerequisite
+Användaren behöver följande för att kunna påbörja testning på branches:
+
+- [ ] [VS Code](https://code.visualstudio.com/download)
+- [ ] [node](https://nodejs.org/en/download/)
+- [ ] [Git](https://git-scm.com/downloads)
+
+# Arbeta på branches
+
+### Skapa lokal kopia
+- [ ] Skapa en mapp: _C:/repository_.
+- [ ] Öppna VS Code och tryck på "File" uppe till vänster, välj "Open Folder"
+- [ ] Markera _C:/repository_ och tryck "Välj mapp"
+
+Nu när du har skapat mapp för repository, behöver du skapa en kopia av repot, som kommer hamna under _C:/repository_.
+- [ ] Börja med att öppna terminalen. **(CTRL + Ö)**
+- [ ] Skriv `git clone https://github.com/Vastra-Gotalandsregionen/komponentkartan.git` i konsolen
+- [ ] Öppna _C:/repository/komponentkartan_ med VS Code.
+- [ ] Öppna terminalen och skriv `npm install`.
+
+Du ska nu vara redo för att arbeta på lokala branches. För att verifiera, kan vi testa genom att öppna sidan lokalt:
+- [ ] Öppna terminalen och skriv `npm run start`.
+
