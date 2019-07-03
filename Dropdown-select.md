@@ -6,10 +6,9 @@ En dropdown används främst vid många alternativ och det är möjligt att låt
 <br>
 Fler än 5 alternativ rekommenderas att visas i dropdown.<br>
 
-![Openclosed](https://user-images.githubusercontent.com/33897418/60416230-94eabc00-9bdd-11e9-971e-19429197bea9.jpg)<br>
+![Openclosed](https://user-images.githubusercontent.com/33897418/60568763-0c4f5580-9d6e-11e9-81f6-a37240e68107.jpg)<br>
 Exempel på öppen och stängd dropdown<br>
 
-![Dropdowntabortval](https://user-images.githubusercontent.com/33897418/60423224-029ee400-9bee-11e9-85dc-6b8dbd7871dc.jpg)<br>
 
 # Kravspecifikation
 - Följer tema
