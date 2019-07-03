@@ -39,7 +39,8 @@ Exempel på öppen och stängd dropdown<br>
 
 ### Specifika krav för dropdown enkel:
 - Klick på val i väljer och stänger dropdown
-- När dropdown är stängd och ett alternativ är valt visas det "namn..."
+- När dropdown är stängd och ett alternativ är valt visas det "Alternativet" 
+- När det valda namnet är förlångt för att få plats i stängd dropdown bryts det med "..."
 - I dropdown enkel finns möjlighet att rensa valt alternativ
 - Readonly visar det valda alternativet i fulltext
 
