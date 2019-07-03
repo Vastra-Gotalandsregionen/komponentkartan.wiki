@@ -4,7 +4,7 @@ En dropdown används främst vid många alternativ och det är möjligt att låt
 
 ![Dropdown-checkbox](https://user-images.githubusercontent.com/33897418/58960596-cb344780-87a7-11e9-9e3a-3fa674c44839.jpg)
 <br>
-Fler än 5 alternativ ska visas i dropdown.<br>
+Fler än 5 alternativ rekommenderas att visas i dropdown.<br>
 
 ![Openclosed](https://user-images.githubusercontent.com/33897418/60416230-94eabc00-9bdd-11e9-971e-19429197bea9.jpg)<br>
 Exempel på öppen och stängd dropdown<br>
@@ -36,6 +36,7 @@ Exempel på öppen och stängd dropdown<br>
 - Långa alternativnamn radbryts(dock aldrig vid hover)
 - Fokus på och i dropdown visas med 3 px blå markering
 - Dropdown kan visas som inaktiv
+- Dropdown alternativlista kan linjeras i höger och vänsterkant
 
 ### Specifika krav för dropdown enkel:
 - Klick på val i väljer och stänger dropdown
