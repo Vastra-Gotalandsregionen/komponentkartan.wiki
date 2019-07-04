@@ -27,7 +27,7 @@ Nu när du har skapat mapp för repository, behöver du skapa en kopia av repot,
 - [ ] Öppna terminalen och skriv `npm install`.
 
 Du ska nu vara redo för att arbeta på lokala branches. För att verifiera, kan vi testa genom att öppna sidan lokalt:
-- [ ] Öppna terminalen och skriv `npm run start`.
+- [ ] Öppna terminalen och skriv `ng serve --open`.
 
 ## Arbeta med feature-branches
 Du har nu allt som behövs för att jobba med feature branches.
@@ -37,3 +37,6 @@ Namnet på feature-branchen ska finnas på storyn i pivotal.
 - [ ] Öppna terminalen
 - [ ] Skriv `npm fetch`
 - [ ] Skriv `npm checkout [namn-på-feature-branch]`
+
+För att öppna applikationen:
+- [ ] Skriv `ng serve --open`, applikationen kommer vara tillgänglig på [http://localhost:3000/](http://localhost:3000/)
