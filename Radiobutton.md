@@ -5,8 +5,11 @@ Radiobuttons används främst om alternativen är färre än 5. Är alternativen
 Vid de tillfällen det finns ett rekommenderat alternativ av de valbara kan det vara bättre att använda en dropdown select istället för radiogroup.
 
 ## Acceptanskriterier
-- Temas inte
-- Radioknappar har fyra tillstånd, aktiv, vald, inaktiv, fokuserad
+- Följer inte tema
+- 16x16 px innan brytgräns
+- 20x20 px efter brytgräns
+- Radiobuttons har aktiv, inaktiv, vald aktiv, vald inaktiv, fokusstates
+
 
 _Tillgänglighetskrav_
 - Space: Markerar den fokuserade radioknappen om den inte redan är markerad.
