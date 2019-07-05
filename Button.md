@@ -55,7 +55,7 @@ Negativa fall:<br>
 * Knappens bredd styrs av texten 10 px marginal på båda sidor oavsett brytgräns. 
 * Annars samma acceptanskriterier som primärknapp.
 
-![Discrete](https://user-images.githubusercontent.com/33897418/58331611-c97a9380-7e39-11e9-98ed-c12cddbaf55b.png)
+![Discrete](https://user-images.githubusercontent.com/33897418/60703273-abf11d00-9f01-11e9-9a83-01a4ae5940cb.jpg)
 
 ### Textlänk
 * Textlänkens färg är inte systemspecifik.
