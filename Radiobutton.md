@@ -6,7 +6,7 @@ Vid de tillfällen det finns ett rekommenderat alternativ av de valbara kan det 
 
 ## Acceptanskriterier
 - Temas inte
-- 
+- Radioknappar har fyra tillstånd, aktiv, vald, inaktiv, fokuserad
 
 _Tillgänglighetskrav_
 - Space: Markerar den fokuserade radioknappen om den inte redan är markerad.
@@ -14,15 +14,12 @@ _Tillgänglighetskrav_
 - Vänsterpil och Pil upp: Flytta fokus till föregående radioknapp i gruppen, avmarkera den tidigare fokuserade knappen och markera den nyfokuserade knappen. Om fokus ligger på den första knappen flyttas fokus och markeringtill den sista knappen.
 - Om ingen av radioknapparna är markerade ställs in fokus på den första radioknappen i gruppen
 - Om en radioknapp är markerad ställs fokus på den markerade knappen
-
-
-
-- The radio buttons are contained in or owned by an element with role radiogroup .
-- Each radio button element has role radio .
-- If a radio button is checked, the radio element has aria-checked set to true. If it is not checked, it has aria-checked set to false.
-- Each radio element is labeled by its content, has a visible label referenced by aria-labelledby , or has a label specified with aria-label .
-- The radiogroup element has a visible label referenced by aria-labelledby or has a label specified with aria-label .
-- If elements providing additional information about either the radio group or each radio button are present, those elements are referenced by the radiogroup element or radio elements with the aria-describedbyproperty.
+- Radioknapparna finns i eller ägs av ett element med rollen radiogroup
+- Varje radioknappselement har rollen "radio"
+- Om en radioknapp är markerad har radionelementet aria-checked satt till "true". Om den inte är markerad, har den aria-checked inställt på "false"
+- Varje radioelement är märkt med innehållet och har en synlig etikett som är refererad av aria-labelledby eller har en label som anges med aria-label
+- Radiogruppelementet har en synlig etikett refererad med aria-marked by eller har en etikett som anges med aria-label
+- Om element som ger ytterligare information om antingen radiogruppen eller varje radioknapp finns så hänvisas dessa element av radiogruppelementet eller radioelementen med den aria-describedbyproperty
 
 ![Dropdown-Checkbox Copy 4](https://user-images.githubusercontent.com/33897418/60698673-d71f4080-9ef0-11e9-874c-e67016f9f146.jpg) <br>
 
