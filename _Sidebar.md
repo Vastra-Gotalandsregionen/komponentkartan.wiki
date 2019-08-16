@@ -3,6 +3,7 @@
 [Releaser](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Releaser-(prelimin%C3%A4rt))<br>
 [Generell arbetsprocess](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Generell-arbetsprocess)<br>
 [Arbetsprocess - Branchstrategi](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Arbetsprocess---Branchstrategi)<br>
+[Testguide](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Testguide)<br>
 
 # Komponenter
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
