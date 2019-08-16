@@ -5,6 +5,10 @@ Vid tillfällen då alternativ som avbryt/spara och andra liknande situationer s
 
 I positiva fall skall fokus sättas på det alternativ som användaren mest sannolikt kommer att välja, som i situationen där en användare ska sparas avbryt/spara. I detta fall ska fokusmarkeringen vara på spara och inte avbryt.
 
+![modal](https://user-images.githubusercontent.com/33897418/63163693-77a36d00-c026-11e9-9028-7b0110b235c8.png)<br>
+Avstånd till komponenter i modal.<br>
+![Modaler](https://user-images.githubusercontent.com/33897418/63163696-78d49a00-c026-11e9-818c-4b9ac4108831.png)<br>
+Exempel på olika modaler. <br>
 ## Acceptanskriterier
 - Innehåll i modalen följer tema
 - Modalen skall anpassas efter textinnehållet i höjd
