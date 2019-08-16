@@ -1,7 +1,10 @@
 _Avnändningsområden_
 Inputkomponenten används vid alla tillfällen då någon form av inmatning sker. Input finns i två storlekar men det går att definiera egen storlek vid behov. Vid egen definition av storlek på inputfält är det viktigt att komma ihåg att man definierar storlek före och efter brytgräns.
+![Input Copy](https://user-images.githubusercontent.com/33897418/63164950-42991980-c02a-11e9-890f-9cd5c29f8f40.jpg)<br>
 
-_Acceptanskriterier_
+![Input](https://user-images.githubusercontent.com/33897418/63164955-43ca4680-c02a-11e9-9841-2bcdee31fcab.jpg)<br>
+
+Acceptanskriterier
 * Inputfält temas inte
 * Har en fast höjd på 30 px
 * Finns i två storlekar
