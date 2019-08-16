@@ -27,7 +27,7 @@ Stor<br>
 * Möjlighet att höger och vänsterställa innehållet i inputfältet
 * Flexibel suffix
 
-### Tillgänglighetskrav
+_Tillgänglighetskrav_
 * Det går att fokusera på ett inaktivt inputfält
 * Readspeaker läser upp etikett och den information som förväntas fyllas i inputfält
 * Arialabels?
