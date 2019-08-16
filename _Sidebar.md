@@ -10,4 +10,5 @@
 [Button](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Button)<br>
 [Dropdown select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-select)<br>
 [Radiobutton](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radiobutton)<br>
+[Modal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal)<br>
 ***
