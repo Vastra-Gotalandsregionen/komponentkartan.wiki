@@ -8,10 +8,10 @@ Inputkomponenten används vid alla tillfällen då någon form av inmatning sker
 * Inputfält temas inte
 * Har en fast höjd på 30 px
 * Finns i två storlekar
-Liten
+Liten<br>
 * 160 px i bredd innan brytgräns
 * 180? px i bredd efter brytgräns
-Stor
+Stor<br>
 * 270 px i bredd innan brytgräns
 * 287 px i bredd efter brytgräns
 * Det är möjligt att definiera egen storlek vid behov
@@ -28,3 +28,6 @@ Stor
 * Flexibel suffix
 
 ### Tillgänglighetskrav
+* Det går att fokusera på ett inaktivt inputfält
+* Readspeaker läser upp etikett och den information som förväntas fyllas i inputfält
+* Arialabels?
