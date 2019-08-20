@@ -39,4 +39,5 @@ När en modal öppnas flyttas fokus till ett element i dialogrutan. Se nedan om 
 -- Ett värde satt som "aria-labelledby" som ska referera till en synlig dialogtitel
 -- En etikett som är specificerad med en "aria-label".
 
-Optionally, the aria-describedby property is set on the element with the dialog role to indicate which element or elements in the dialog contain content that describes the primary purpose or message of the dialog. Specifying descriptive elements enables screen readers to announce the description along with the dialog title and initially focused element when the dialog opens.
+Det är valbart om "aria-describedby" är satt på elementet som har rollen "dialog" för att indikera vilket element eller vilka element i dialogen vars innehåll beskriver det primära syftet eller meddelandet av modalen. Att specificera descriptiva meddelanden möjliggör för skärmläsare att läsa upp beskrivningen i samband med titeln på modalen och det första fokuserade elementet i dialogen när den öppnas.
+ 
