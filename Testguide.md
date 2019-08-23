@@ -13,6 +13,12 @@ Användaren behöver följande för att kunna påbörja testning på branches. I
 - [ ] [node](https://nodejs.org/en/download/)
 - [ ] [Git](https://git-scm.com/downloads)
 
+# Installera Angular CLI
+För att köra applikationen behöver vi Angular CLI installerat på datorn. Gör följande:
+- [ ] Öppna VS Code
+- [ ] Öppna terminalen  **(CTRL + Ö)**
+- [ ] skriv: `npm install -g @angular/cli`
+
 # Arbeta på branches
 
 ## Skapa lokal kopia
