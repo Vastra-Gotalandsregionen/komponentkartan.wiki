@@ -2,7 +2,8 @@ Det är beslutat att innan en features släpps måste den först bli accepterad 
 
 # Table Of Contents
 1. [Nödvändig förutsättning](#nödvändig-förutsättning)
-2. [Arbeta på branches](#arbeta-på-branches)
+2. [Installera Angular CLI](#installera-angular-cli)
+3. [Arbeta på branches](#arbeta-på-branches)
     1. [Skapa lokal kopia](#skapa-lokal-kopia)
     2. [Arbeta med feature-branches](#arbeta-med-feature-branches)
 
