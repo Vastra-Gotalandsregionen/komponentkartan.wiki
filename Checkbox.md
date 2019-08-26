@@ -1,7 +1,7 @@
 # Användningsområden
 Checkbox används vid tillfällen där användaren kan göra ett eller flera val som oftast inte är obligatoriska i sin kontext. Checkboxar kan leva för sig själv och i andra sammanhang, exempelvis dropdown select och modal.
 <br><br>
-Vid mindre än 5 alternativ är det att föredra att använda checkboxar istället för en dropdown.<br>
+Vid färre än 5 alternativ är det att föredra att använda checkboxar istället för en dropdown.<br>
 <br>
 Få alternativ:<br>
 ![Dropdown-Checkbox](https://user-images.githubusercontent.com/33897418/58937937-17fe2b00-8774-11e9-9dc7-c74b2719a5ba.jpg)<br>
