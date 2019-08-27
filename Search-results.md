@@ -16,10 +16,11 @@ Kallas ibland Auto complete i andra designsystem. Tillsammans med textfält kall
 * Det är upp till implementatören att utforma den övre stödtexten.
 * Det är upp till implementatören vad som händer då inga träffar finns, detta beror på system och situation
 
-WCAG
+## WCAG
 * Space och Enter väljer fokuserat val.
 * Piltangenter navigerar i listan.
-* Piltangenter loopar runt då listans slut nås.
+* Piltangenter loopar runt då listans slut nås. _Detta är inkonsekvent mot hur Dropdown select har implementerat en Listbox_
 * Enter, mellanslag eller klick på ett alternativ i listan väljer och stänger _Search results_.
 * Tab stänger _Search results_ utan att göra ett val och fokus flyttar till nästa sak i tab-ordningen.
 * Escape stänger _Search results_ utan att göra ett val, fokus förblir på textrutan.
+* Har aria-role _listbox_ *Ej implementerat
