@@ -23,4 +23,3 @@ Kallas ibland Auto complete i andra designsystem. Tillsammans med textfält kall
 * Enter, mellanslag eller klick på ett alternativ i listan väljer och stänger _Search results_.
 * Tab stänger _Search results_ utan att göra ett val och fokus flyttar till nästa sak i tab-ordningen.
 * Escape stänger _Search results_ utan att göra ett val, fokus förblir på textrutan.
-* Har aria-role _listbox_ *Ej implementerat
