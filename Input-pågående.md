@@ -16,7 +16,7 @@ Liten<br>
 Stor<br>
 * 270 px i bredd innan brytgräns
 * 287 px i bredd efter brytgräns
-* Det är möjligt att definiera egen bredd vid behov
+* Det är möjligt att definiera egen bredd på inputfältet vid behov
 * Det går att visa felmeddelande i anknytning till input
 * Det går att sätta validering på inputfältet(Nödvändigt att ha med fördefinierade valideringar eller är det upp till resp projekt?)
   * Maxlängd
@@ -25,6 +25,7 @@ Stor<br>
   * Endast bokstäver
   * Format
 * Readonlyläge finns för input
+* Det finns ett inaktivt läge för input
 * Vid readonly visas innehåll utan “ram”
 * Möjlighet att höger och vänsterställa innehållet i inputfältet
 * Flexibel suffix
