@@ -14,9 +14,9 @@ Liten<br>
 Stor<br>
 * 270 px i bredd innan brytgräns
 * 287 px i bredd efter brytgräns
-* Det är möjligt att definiera egen storlek vid behov
+* Det är möjligt att definiera egen bredd vid behov
 * Det går att visa felmeddelande i anknytning till input
-* Det går att sätta validering på inputfältet(Nödvändigt att ha med fördefinierade valideringar?)
+* Det går att sätta validering på inputfältet(Nödvändigt att ha med fördefinierade valideringar eller är det upp till resp projekt?)
   * Maxlängd
   * Obligatorisk
   * Endast siffror
