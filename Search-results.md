@@ -1,10 +1,12 @@
 # Användningsområden
-_Search results_ är en lista som kan användas tillsammans med en _Input_ eller _Filter textbox_ och fällas ut med alternativ. Den är en bra hjälp för användaren för få återkoppling vid val ur ett stort antal alternativ.
+_Search results_ är en lista som kan användas tillsammans med en _Input_ eller _Filter textbox_ och fälls ut för att visa valbara alternativ. Den är en bra hjälp för användaren för få återkoppling vid val ur ett stort antal alternativ.
 
 Det finns möjlighet att lägga till en stödjande text överst i listan, för att förtydliga att alla träffar inte listats och att användaren behöver specificera sin sökning ytterligare.
 
 ### Bra att veta
 Kallas ibland Auto complete i andra designsystem. Tillsammans med textfält kallas den Combobox.
+
+![Search result@2x](https://user-images.githubusercontent.com/24866102/63856200-58e79380-c9a1-11e9-8897-d5fc418411a1.png)
 
 # Kravspec
 * Alternativ visas som enkla rader eller med en stödjande extrarad. En lång alternativtext visas på flera rader.
