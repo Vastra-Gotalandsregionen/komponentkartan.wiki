@@ -28,13 +28,13 @@ BILD!
 * Det går att från månadsvyn klicka på året och zooma ut till en årsväljare (och sedan tillbaka)
 * Vid klick på popup-kalenderns bakgrund "försvinner" fokus. Det är möjligt att använda piltangenterna för att börja navigera bland alternativen igen.
 
-Angular
+## Angular
 * Man ska kunna lägga in datepicker i angular reactive forms
 * Använda Angular Validators och fungera och se ut som innan.
 * Man ska kunna använda validator.required
 
 
-Styling
+## Styling
 * Datumväljaren följer färgtema
 * Datumväljaren har en fast höjd på 30 px
 * Under brytgränsen är datumväljaren 160 px bred
@@ -50,13 +50,13 @@ Styling
 
 
 
-# WCAG
+## # WCAG
 * En rubrik kan kopplas till datumväljaren. 
 * När komponenten är i fokus, läser skärmläsaren:
    * Om den saknar rubrik: Läs platshållartext.
    * Om den har en rubrik, läses både rubrik och innehåll.
 
-*Tangentbordsnavigering*
+### *Tangentbordsnavigering*
 * När datumväljaren är fokuserad och man trycker Enter öppnas en popup-kalender med val av datum (eller månad eller år beroende på vad man valt att visa) och fokus flyttas till dagens datum/närmsta valbara/valt datum
 * Escape stänger popup-kalendern utan förändring och fokus hamnar på datumväljaren
 * Piltangenterna används för att navigera mellan olika alternativ i popup-kalendern 
