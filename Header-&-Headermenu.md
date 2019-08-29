@@ -1,5 +1,7 @@
 # Användningsområde
-VGRdekal får endast användas på färgerna röd, blå och grön. Länkar i header menu kan gå till sidor inom applikationen samt externa sidor. När header menu länkar ut till externa sidor rekommenderas att en ny flik öppnas i webbläsaren. 
+VGRdekal* får endast användas på färgerna röd, blå och grön. Länkar i header menu kan gå till sidor inom applikationen samt externa sidor. När header menu länkar ut till externa sidor rekommenderas att en ny flik öppnas i webbläsaren. 
+
+*VGRdekal är illustrationen på bakgrunden, inte logotypen till vänster.
 
 ![headern](https://user-images.githubusercontent.com/33897418/58317063-4f381800-7e15-11e9-8fe4-534ab3bdc84d.jpg)
 ![headerR](https://user-images.githubusercontent.com/33897418/58317051-4ba49100-7e15-11e9-87b2-91f34143e0f3.jpg)
