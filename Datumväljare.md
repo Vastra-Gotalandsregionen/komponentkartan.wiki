@@ -4,6 +4,8 @@ Datumväljare används för att välja ett datumintervall eller ett specifikt da
 Datumväljaren består av ett inmatningsfält för att skriva in datum och en knapp som öppnar en popup-kalender med datum som kan väljas. Det går att hoppa mellan dag, månad och år i popup-kalendern. Det är rekommenderat att låta användarna skriva in datum från tangentbordet eftersom det snabbar upp interaktionen. 
 Datumväljaren accepterar flera format på datum, men det finns en platshållare i inmatningsfältet som är tänkt att leda användaren till att mata in på det snabbaste formatet. Om användaren matar in ett format som inte accepteras ges ett felmeddelande. 
 
+![Datumväljare med textinmatning visas med platshållare ÅÅMMDD och datumväljare utan textinmatning visas med platshållare 'Välj datum'](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Datepicker.png)
+
 För att datumväljaren ska bli förståelig för användare som använder skärmläsare rekommenderas att alltid associera datumväljaren med en rubrik som beskriver vad datumet som ska väljas är till för, t.ex. 'Giltighet, startdatum'. Om ingen rubrik associeras kommer skärmläsaren läsa upp platshållartexten i datumväljaren.
 
 ![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Datepicker-ra%CC%88tt-a%CC%8A-fel.png)
