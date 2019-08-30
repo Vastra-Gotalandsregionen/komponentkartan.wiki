@@ -49,16 +49,14 @@ För att datumväljaren ska bli förståelig för användare som använder skär
 * Hover på texten i "headern" i popup-kalendern gör så att texten blir fet. Står det januari 2019 blir det **januari 2019** på hover
 * I årsvyn visas 9 år, innevarande år är i mitten
 
+![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Datepicker-states.png)
 
 
-
-## WCAG
+## Tillgänglighetskrav
 * En rubrik kan kopplas till datumväljaren. 
 * När komponenten är i fokus, läser skärmläsaren:
    * Om den saknar rubrik: Läs platshållartext.
    * Om den har en rubrik, läses både rubrik och innehåll.
-
-### Tangentbordsnavigering
 * När datumväljaren är fokuserad och man trycker Enter öppnas en popup-kalender med val av datum (eller månad eller år beroende på vad man valt att visa) och fokus flyttas till dagens datum/närmsta valbara/valt datum
 * Escape stänger popup-kalendern utan förändring och fokus hamnar på datumväljaren
 * Piltangenterna används för att navigera mellan olika alternativ i popup-kalendern 
