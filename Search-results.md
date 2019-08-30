@@ -8,8 +8,6 @@ Kallas ibland Auto complete i andra designsystem. Tillsammans med textfält kall
 
 ![Search result@2x](https://user-images.githubusercontent.com/24866102/63856200-58e79380-c9a1-11e9-8897-d5fc418411a1.png)
 
-![Bild](https://www.dropbox.com/s/f2l271rdxchif8z/GRATTIS%20JOHANNA%21.png)
-
 # Kravspec
 * Alternativ visas som enkla rader eller med en stödjande extrarad. En lång alternativtext visas på flera rader.
 * Markering visas som en rektangel i vänsterkant på hela resultatträffen, oavsett antal rader.
