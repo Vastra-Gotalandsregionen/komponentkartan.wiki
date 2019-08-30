@@ -7,7 +7,7 @@ Det finns möjlighet att lägga till en stödjande text överst i listan, för a
 Kallas ibland Auto complete i andra designsystem. Tillsammans med textfält kallas den Combobox.
 
 ![Search result@2x](https://user-images.githubusercontent.com/24866102/63856200-58e79380-c9a1-11e9-8897-d5fc418411a1.png)
-![Search result](https://www.dropbox.com/s/f2l271rdxchif8z/GRATTIS%20JOHANNA%21.png?dl=0)
+![Bild](https://www.dropbox.com/s/f2l271rdxchif8z/GRATTIS%20JOHANNA%21.png)
 
 # Kravspec
 * Alternativ visas som enkla rader eller med en stödjande extrarad. En lång alternativtext visas på flera rader.
