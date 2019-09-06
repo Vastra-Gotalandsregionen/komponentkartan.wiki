@@ -1,17 +1,19 @@
 ## Användningsområde
-Menyn används för navigering till olika interna sidor och är placerad till vänster. Färgen längs den vänstra sidan är temad. Menyn består av:
-* En meny header
-* En eller fler menyval
-* En eller fler submenyer
-* En eller fler menyavdelare
+Menyn används för navigering till olika interna sidor och är placerad till vänster. Färgen längs den vänstra sidan följer tema. 
 
-En välstrukturerad meny ska vara uppdelad efter användarnas förståelse av innehåll/funktionalitet som systemet är avsedd för. Med fördel kan menyval som används oftast vara placerad överst i hierarkin. Dock ska menyvalens placering vara statiskt när
-ordningen har väl bestämts. 
+Menyn består av:
+* Ett menyhuvud för plats för rubrik
+* Ett eller flera menyval
+* En eller flera undermenyer
+* En eller flera menyavdelare
 
+En välstrukturerad meny ska vara uppdelad efter användarnas förståelse av innehåll/funktionalitet som systemet är avsedd för. Med fördel kan menyval som används oftast vara placerad överst i hierarkin, men ha fasta platser när de har bestämts. 
 
-Acceptanskriterier
-## Meny - <vgr-sidebar-menu>
-Menyn har en fast bred på 225px (198px för skärmar under 1459px)
+![unnamed](https://user-images.githubusercontent.com/33897418/64416254-228fcf80-d097-11e9-9a74-6041a13e3943.png)<br>
+
+# Acceptanskriterier
+* Meny - <vgr-sidebar-menu>
+* Menyn har en fast bred på 225px (198px för skärmar under 1459px)
 
 ## Meny header - <div class=”menu__header”>
 Meny headern har en fast höjd på 72px (63px för skärmar under 1459px)
