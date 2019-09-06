@@ -1,9 +1,10 @@
 ## Användningsområde
-Menyn används för navigering till olika interna sidor och är placerad till vänster. Färgen längs den vänstra sidan beror på systemet. Menyn består av:
-en meny header
-en eller fler menyval
-en eller fler submenyer
-en eller fler menyavdelare
+Menyn används för navigering till olika interna sidor och är placerad till vänster. Färgen längs den vänstra sidan är temad. Menyn består av:
+* En meny header
+* En eller fler menyval
+* En eller fler submenyer
+* En eller fler menyavdelare
+
 En välstrukturerad meny ska vara uppdelad efter användarnas förståelse av innehåll/funktionalitet som systemet är avsedd för. Med fördel kan menyval som används oftast vara placerad överst i hierarkin. Dock ska menyvalens placering vara statiskt när
 ordningen har väl bestämts. 
 
