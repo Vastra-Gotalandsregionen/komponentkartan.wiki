@@ -11,7 +11,7 @@ För att datumväljaren ska bli förståelig för användare som använder skär
 ![Datepicker-rätt-å-fel](https://user-images.githubusercontent.com/35460884/64021244-ca574b80-cb33-11e9-8aff-2bcb65daa2a2.png)
 
 # Kravspecifikation
-* Datumväljaren består av ett litet inmatningsfält (input) och en knapp för att öppna popup-kalendern. 
+* Datumväljaren består av ett litet inmatningsfält (input) och ikon som visar att det är en kalender.
 * Datumväljaren gör det möjligt att välja dag, månad och år.
 * I inmatningsfältet visas en platshållare som indikerar önskad format – ÅÅMMDD
 * Förvalt är att textinmatning av datum tillåts. Vid klick på kontrollen ställer sig markören i textfältet. När fältet är fokuserat, kan man börja skriva in text. Platshållaren visas tills användaren skrivit in något.
