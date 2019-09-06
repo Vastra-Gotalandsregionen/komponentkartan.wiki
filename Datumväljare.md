@@ -13,7 +13,7 @@ För att datumväljaren ska bli förståelig för användare som använder skär
 # Kravspecifikation
 * Datumväljaren består av ett litet inmatningsfält (input) och ikon som visar att det är en kalender.
 * Datumväljaren gör det möjligt att välja dag, månad och år.
-* I inmatningsfältet visas en platshållare som indikerar önskad format – ÅÅMMDD
+* I inmatningsfältet visas en platshållare som indikerar önskad format – ÅÅMMDD.
 * Förvalt är att textinmatning av datum tillåts. Vid klick på kontrollen ställer sig markören i textfältet och kalendervyn öppnas. När fältet är fokuserat, kan man börja skriva in text. Platshållaren visas tills användaren skrivit in något.
 * Val av datum väljer och stänger kalender.
 * Om inget datum är valt ska kalenderns position vara på dagens datum. Om idag ej ligger inom max/min, visas den första vy som innehåller valbara datum.
