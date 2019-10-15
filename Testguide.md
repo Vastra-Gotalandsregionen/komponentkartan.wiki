@@ -42,8 +42,8 @@ Du har nu allt som behövs för att jobba med feature branches.
 Namnet på feature-branchen ska finnas på storyn i pivotal.
 
 - [ ] Öppna terminalen
-- [ ] Skriv `npm fetch`
-- [ ] Skriv `npm checkout [namn-på-feature-branch]`
+- [ ] Skriv `git fetch`
+- [ ] Skriv `git checkout [namn-på-feature-branch]`
 
 För att öppna applikationen:
 - [ ] Skriv `ng serve --open`, applikationen kommer vara tillgänglig på [http://localhost:3000/](http://localhost:3000/)
