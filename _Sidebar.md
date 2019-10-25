@@ -8,7 +8,7 @@
 # Komponenter
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
 [Header & Headermenu](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Header-&-Headermenu)<br>
-[Button](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Button)<br>
+[Knapp](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Knapp)<br>
 [Dropdown select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-select)<br>
 [Radiobutton](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radiobutton)<br>
 [Modal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal)<br>
