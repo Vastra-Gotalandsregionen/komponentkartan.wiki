@@ -1,13 +1,13 @@
 # Användningsområden
-En dropdown används främst vid många alternativ och det är möjligt att låta användaren välja ett alternativ i dropdown select eller flera. Om de tillgängliga alternativen är fler än 20 så visas även ett sökfält i dropdown select som gör det enklare att hitta bland alternativen. Detta gäller både för dropdown select multi och dropdown select enkel.
+En rullgardinsmeny används främst vid många alternativ och det är möjligt att låta användaren välja ett alternativ i rullgardinsmenyn eller flera. Om de tillgängliga alternativen är fler än 20 så visas även ett sökfält i rullgardinsmenyn som gör det enklare att hitta bland alternativen. Detta gäller både för rullgardinsmeny multi och rullgardinsmeny enkel.
 <br>
 
 ![Dropdown-checkbox](https://user-images.githubusercontent.com/33897418/58960596-cb344780-87a7-11e9-9e3a-3fa674c44839.jpg)
 <br>
-Fler än 5 alternativ rekommenderas att visas i dropdown.<br>
+Fler än 5 alternativ rekommenderas att visas i rullgardinsmeny.<br>
 
 ![Openclosed](https://user-images.githubusercontent.com/33897418/60568763-0c4f5580-9d6e-11e9-81f6-a37240e68107.jpg)<br>
-Exempel på öppen och stängd dropdown<br>
+Exempel på öppen och stängd rullgardinsmeny.<br>
 
 
 # Kravspecifikation
@@ -19,69 +19,69 @@ Exempel på öppen och stängd dropdown<br>
 *Stor*<br>
   - 270 px i bredd innan brytgräns
   - 287 px i bredd efter brytgräns
-- Vid fler än 20 alternativ visas sökfält i dropdown select
-- Sökfältet i dropdownen filtrerar alternativen allteftersom användaren fyller i sökordet bokstav för bokstav
-- Listan(alternativen) tillhörande dropdown har en maxhöjd och innan dess anpassa sig till antalet alternativ i listan
+- Vid fler än 20 alternativ visas sökfält i rullgardinsmeny
+- Sökfältet i rullgardinsmenyn filtrerar alternativen allteftersom användaren fyller i sökordet bokstav för bokstav
+- Listan(alternativen) tillhörande rullgardinsmeny har en maxhöjd och innan dess anpassa sig till antalet alternativ i listan
   - Växer aldrig mer än 390 px i höjd(innan brytgräns) 
   - Växer aldrig mer än 364 px (i liten) efter brytgräns
   - Därefter visas en scrollbar och en gradient i nederkant som indikerar på att det finns fler alternativ än vad som visas i listan.
 - Scrollbar i listan skall visas när det finns mer alternativ i listan än vad som finns plats (dvs fler än 8)
 - Hover över val i dropdown gör att alternativ blir fetmarkerad med markerad vänsterlinje som i min sida menyn 4x30 px 
 - Alternativ kan visas på flera rader
-- Vid klick varsomhelst utanför dropdownens alternativ stänger dropdown
+- Vid klick varsomhelst utanför rullgardinsmenyns alternativ stänger rullgardinsmenyn
 - Sista synliga raden i listan skall *dimmas* enligt design när scrollbaren syns
 - Det finns möjlighet att konfigurera egen placeholdertext i dropdown, defaulttext är "Välj"
 - Om inget alternativ finns valt så visas ingenting vid readonly
 - Långa alternativnamn radbryts(dock aldrig vid hover)
 - Fokus på och i dropdown visas med 3 px blå markering
-- Dropdown kan visas som inaktiv
-- Dropdown alternativlista kan linjeras i höger och vänsterkant
+- Rullgardinsmeny kan visas som inaktiv
+- Rullgardinsmenyns alternativlista kan linjeras i höger och vänsterkant
 
-### Specifika krav för dropdown enkel:
-- Klick på val i väljer och stänger dropdown
-- När dropdown är stängd och ett alternativ är valt visas det "Alternativet" 
-- När det valda namnet är förlångt för att få plats i stängd dropdown bryts det med "..."
-- I dropdown enkel finns möjlighet att rensa valt alternativ
-- Readonly visar det valda alternativet i fulltext
+### Specifika krav för rullgardinsmeny enkel:
+- Klick på val i väljer och stänger rullgardinsmenyn
+- När rullgardinsmenyn är stängd och ett alternativ är valt visas det "Alternativet" 
+- När det valda namnet är förlångt för att få plats i stängd rullgardinsmeny bryts det med "..."
+- I rullgardinsmeny enkel finns möjlighet att rensa valt alternativ
+- Läsläge visar det valda alternativet i fulltext
 
-### Specifika krav för dropdown multi:
-- Klick på alternativ väljer och markerar checkbox(stänger inte dropdown)
-- Valt alternativ är bold och checkbox är markerad
-- När dropdown multi är stängd och flera alternativ är valda visas "x st valda", "namn, namn..." eller "Alla(x/x) valda"
-  - Vid många och långa namn bryts text med ... i stängd dropdown
-- Klick på "Välj alla" väljer samtliga alternativ(stänger inte dropdown)
+### Specifika krav för rullgardinsmeny multi:
+- Klick på alternativ väljer och markerar kryssruta(stänger inte rullgardinsmenyn)
+- Valt alternativ är fetmarkerat(bold) och kryssruta är markerad
+- När rullgardinsmeny multi är stängd och flera alternativ är valda visas "x st valda", "namn, namn..." eller "Alla(x/x) valda"
+  - Vid många och långa namn bryts text med ... i stängd rullgardinsmeny
+- Klick på "Välj alla" väljer samtliga alternativ(stänger inte rullgardinsmeny)
 - På hover på stängd dropdown visas tooltip som listar hela strängen med valda alternativ separerade med komma
-- Readonly visar alla valda alternativ i fulltext i en punktlista(De valda alternativen visas separerade med kommatecken mellanslag ", ")
+- Läsläget visar alla valda alternativ i fulltext i en punktlista(De valda alternativen visas separerade med kommatecken mellanslag ", ")
 
 _Tillgänglighetskrav_
-- När dropdownen är i fokus, läser skärmläsaren
+- När rullgardinsmenyn är i fokus, läser skärmläsaren
   - Om den saknar rubrik "'Välj avdelning' i listruta"
   - Om den har en rubrik "'Välj *rubrik*' i listruta"
 
 - *Enter*
-  - Om fokus är på den stängda dropdownen: Öppnar listboxen och fokus hamnar på
+  - Om fokus är på den stängda rullgardinsmenyn: Öppnar listboxen och fokus hamnar på
     - Tidigare valt alternativ, eller
     - Om ingenting var valt på sökfältet, om det finns, eller
     - På det första i listan.
-  - Om fokus är någonstans i listan/listboxen: Kollapsar listboxen och väljer det alternativ som är i fokus. Flyttar fokus till den stängda dropdownen.
+  - Om fokus är någonstans i listan/listboxen: Kollapsar listboxen och väljer det alternativ som är i fokus. Flyttar fokus till den stängda rullgardinsmenyn.
   - Om fokus är på knappen "Ta bort", återställer alla val och stänger listboxen.
-- *Escape*, om listboxen är öppen: Kollapsar listboxen och flyttar fokus till den stängda dropdownen.
+- *Escape*, om listboxen är öppen: Kollapsar listboxen och flyttar fokus till den stängda rullgardinsmenyn.
 - *Pil ned*
   - Om fokus är någonstans i listan/listboxen: Flyttar fokus till nästa alternativ nedåt.
   - Om fokus är på sista alternativet, flyttas inte fokus.
-  - Om fokus är på den stängda dropdownen: Öppnar listboxen och fokus hamnar på nästa alternativ i listan, nedan tidigare valt alternativ, eller på det första i listan om inget var valt.
+  - Om fokus är på den stängda rullgardinsmenyn: Öppnar listboxen och fokus hamnar på nästa alternativ i listan, nedan tidigare valt alternativ, eller på det första i listan om inget var valt.
 - *Pil upp*
   - Om fokus är någonstans i listan/listboxen: Flyttar fokus till nästa alternativ uppåt.
-  - Om fokus är på den stängda dropdownen: Öppnar listboxen och fokus hamnar på föregående alternativ i listan, över tidigare valt alternativ, eller på det första i listan om inget var valt.
+  - Om fokus är på den stängda rullgardinsmenyn: Öppnar listboxen och fokus hamnar på föregående alternativ i listan, över tidigare valt alternativ, eller på det första i listan om inget var valt.
   - Om något är valt, flyttar fokus från alternativ 1 till knappen "Ta bort" och sedan till sökfältet.
   - Om ingenting är valt, flyttar fokus direkt från alternativ 1 till sökfältet.
   - Om fokus är på första alternativet/sökfältet och inga navigerbara saker finns ovanför, flyttas inte fokus.
 - *Home*, om fokus är någonstans i listan/listboxen: Flyttar fokus till sökfältet om det finns, alternativt det första alternativet i listan.
 - *End*, om fokus är någonstans i listan/listboxen: Flyttar fokus till det sista alternativet i listan.
 - *Teckentangent* (bokstäver, siffror och underscore "word characters"): Flyttar fokus till nästa alternativ vars namn startar med tecknet.
- - Flera teckentangenter i snabb följd: Flyttar fokus till nästa alternativ vars namn startar med den följd av tecken som angivits. Låt oss tillsammans labba fram hur snabb tid som är rimligt, när detta byggs.
+ - Flera teckentangenter i snabb följd: Flyttar fokus till nästa alternativ vars namn startar med den följd av tecken som angivits.
 
-**I tillägg till ovanstående beteende, gäller även följande för multi-select dropdown select:**
+**I tillägg till ovanstående beteende, gäller även följande för rullgardinsmeny multi:**
 - *Enter*, om fokus är på "Välj alla"
   - Om alla alternativ är valda: Avväljer alla och stänger
   - Annars: Väljer alla och stänger
