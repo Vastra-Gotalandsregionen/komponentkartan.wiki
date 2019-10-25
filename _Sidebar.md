@@ -9,7 +9,7 @@
 [Kryssruta](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Kryssruta)<br>
 [Huvud & Huvudmeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Huvud-&-Huvudmeny)<br>
 [Knapp](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Knapp)<br>
-[Dropdown select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-select)<br>
+[Rullgardinsmeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Rullgardinsmeny)<br>
 [Radioknapp](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radioknapp)<br>
 [Modal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal)<br>
 [Datumväljare](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Datumv%C3%A4ljare)<br>
