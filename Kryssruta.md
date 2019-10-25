@@ -1,5 +1,5 @@
 # Användningsområden
-Checkbox används vid tillfällen där användaren kan göra ett eller flera val som oftast inte är obligatoriska i sin kontext. Checkboxar kan leva för sig själv och i andra sammanhang, exempelvis dropdown select och modal.
+Kryssruta används vid tillfällen där användaren kan göra ett eller flera val som oftast inte är obligatoriska i sin kontext. Kryssrutor kan leva för sig själv och i andra sammanhang, exempelvis dropdown select och modal.
 <br><br>
 Vid färre än 5 alternativ är det att föredra att använda checkboxar istället för en dropdown.<br>
 <br>
