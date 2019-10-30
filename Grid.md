@@ -34,6 +34,6 @@ _Tillgänglighetskrav_
 * Pil upp och ner för att gå mellan listrader
 * Home går till första raden
 * End går till sista raden
-* Animation vid öppning av kort - konfigurerbart att välja mellan fördefinierade hastigheter**Lägg till text om hastighet i listan**
-* Det finns en inbyggd loader i listan**lägg till loader i exempel**
+* Animation vid öppning av kort - konfigurerbart att välja mellan fördefinierade hastigheter **Lägg till text om hastighet i listan**
+* Det finns en inbyggd loader i listan **lägg till loader i exempel**
 * Det är möjligt att ha notifieringar på listrader eller på hela listan
