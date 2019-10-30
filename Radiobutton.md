@@ -1,8 +1,8 @@
 # Användningsområde
-En radioknapp(radiogrupp) används då endast ett av förbestämda alternativ är valbart till skillnad från kryssruta där flera eller alla alternativ är valbara. 
+En radioknapp(radiogrupp) används då endast ett av förbestämda alternativ är valbart till skillnad från checkbox där flera eller alla alternativ är valbara. 
 
-Radioknappar används främst om alternativen är färre än 5. Är alternativen fler än 5 används istället en rullgardinsmeny.
-Vid de tillfällen det finns ett rekommenderat alternativ av de valbara kan det vara bättre att använda en rullgardinsmeny istället för radiogrupp.
+Radioknappar används främst om alternativen är färre än 5. Är alternativen fler än 5 används istället en dropdown enkel.
+Vid de tillfällen det finns ett rekommenderat alternativ av de valbara kan det vara bättre att använda en dropdown enkel istället för radiogrupp.
 
 ## Acceptanskriterier
 - Följer inte tema
