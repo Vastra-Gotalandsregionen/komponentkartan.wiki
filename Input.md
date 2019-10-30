@@ -20,7 +20,6 @@ Ett inputfält ska indikera vad för typ av inmatning som ska ske. Om inputfält
 * Det är valbart att visa suffix och prefix, höger och vänsterställd, default suffix med högerställt värde, prefix med vänsterställt värde
 * Det är valbart att lägga till etikett till inputfältet default är att etikett kommer med inputfältet
 
-
 _Tillgänglighetskrav_
 * Det går att fokusera på ett inaktivt inputfält
 * Readspeaker läser upp etikett, ev placeholdertext och typ av värde som ska matas in
