@@ -47,7 +47,7 @@ Exempel på öppen och stängd dropdown.<br>
 ### Specifika krav för dropdown multi:
 - Klick på alternativ väljer och markerar kryssruta(stänger inte dropdown)
 - Valt alternativ är fetmarkerat(bold) och kryssruta är markerad
-- När rullgardinsmeny multi är stängd och flera alternativ är valda visas "x st valda", "namn, namn..." eller "Alla(x/x) valda"
+- När dropdown multi är stängd och flera alternativ är valda visas "x st valda", "namn, namn..." eller "Alla(x/x) valda"
   - Vid många och långa namn bryts text med ... i stängd dropdown
 - Klick på "Välj alla" väljer samtliga alternativ(stänger inte dropdownen)
 - På hover på stängd dropdown visas tooltip som listar hela strängen med valda alternativ separerade med komma
@@ -81,7 +81,7 @@ _Tillgänglighetskrav_
 - *Teckentangent* (bokstäver, siffror och underscore "word characters"): Flyttar fokus till nästa alternativ vars namn startar med tecknet.
  - Flera teckentangenter i snabb följd: Flyttar fokus till nästa alternativ vars namn startar med den följd av tecken som angivits.
 
-**I tillägg till ovanstående beteende, gäller även följande för rullgardinsmeny multi:**
+**I tillägg till ovanstående beteende, gäller även följande för dropdown multi:**
 - *Enter*, om fokus är på "Välj alla"
   - Om alla alternativ är valda: Avväljer alla och stänger
   - Annars: Väljer alla och stänger
