@@ -20,7 +20,7 @@ Grid(lista) är en central del och används på många ställen i projekten.
 Notering, istället för att “rulla” över headern så hade det varit snyggt om den “trycker ut” istället..
 * Det är konfigurerbart om listan ska visa antal poster i listan
 * Listrader behöver inte kunna öppnas - hover, pressed visas då inte utan bara fokusmarkering 
-* Paginering finns möjlig **skriva till text om pagineringen och notifiering**
+* Paginering finns möjlig 
 * Hover av lista ger listraden en skugga
 * Ta bort box-shadow för pressed state
 * Release öppnar listrad och den får en skugga
@@ -34,6 +34,6 @@ _Tillgänglighetskrav_
 * Pil upp och ner för att gå mellan listrader
 * Home går till första raden
 * End går till sista raden
-* Animation vid öppning av kort - konfigurerbart att välja mellan fördefinierade hastigheter **Lägg till text om hastighet i listan**
-* Det finns en inbyggd loader i listan **lägg till loader i exempel**
+* Animation vid öppning av kort - konfigurerbart att välja mellan fördefinierade hastigheter 
+* Det finns en inbyggd loader i listan 
 * Det är möjligt att ha notifieringar på listrader eller på hela listan
