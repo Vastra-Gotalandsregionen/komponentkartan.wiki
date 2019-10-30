@@ -1,5 +1,5 @@
 # Användningsområde
-Grid(lista) är en central del och används på många ställen i projekten. 
+Grid(lista) är en central del i alla projekt och används bland annat för att lista användare, enheter, felposter mm. 
 
 ## Acceptanskriterier
 * Defaulthöjd på stängda listrader är 36 px i höjd innan brytgräns
