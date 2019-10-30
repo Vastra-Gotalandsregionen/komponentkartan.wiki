@@ -1,7 +1,9 @@
-# Avnändningsområde
-Inputkomponenten används vid tillfällen då någon form av inmatning sker. Input finns i två defaultbredder men det går att definiera egen storlek vid behov. Vid egen definition av storlek på inputfält är det viktigt att komma ihåg att man definierar storlek före och efter brytgräns. <br>
+# Användningsområde
+Inputkomponenten används vid tillfällen då någon form av inmatning sker. Input finns i två defaultbredder men det går att definiera egen storlek vid behov. Vid egen definition av storlek på inputfält är det viktigt att tänka på att man definierar storlek före och efter brytgräns. <br>
 <br>
-Ett inputfält ska indikera vad för typ av inmatning som ska ske. Om inputfältet har en maxgräns på 4 siffror ska användaren också kunna se detta på bredden av inputfältet. Detta betyder inte att alla ska inputfält ska anpassas efter exakt antal tecken utan det kan istället också vara en visuell avvägning för att skapa ett mer konsekvent och lugnare flöde. Implementatören styr sin egen validering av inputfältet. Detta betyder att det inte finns någon inbyggd validering i komponenten. 
+Ett inputfält ska indikera vad för typ av inmatning som ska ske. Om inputfältet har en maxgräns på 4 siffror ska användaren också kunna avgöra detta på bredden av inputfältet. Detta betyder inte att alla ska inputfält ska anpassas efter exakt antal tecken utan det är också en visuell avvägning för att skapa ett konsekvent och lugnt flöde. 
+
+Det går att lägga på validering på inputkomponenten som maxantal, endast siffror, e-mailvalidering mm som implementatören själv styr över. Detta betyder att det inte finns någon inbyggd validering i komponenten. 
 ![Input](https://user-images.githubusercontent.com/33897418/63841400-05fee380-c983-11e9-85a4-6cb97266e4b2.jpg)<br>
 
 ![Input](https://user-images.githubusercontent.com/33897418/63164955-43ca4680-c02a-11e9-9841-2bcdee31fcab.jpg)<br>
