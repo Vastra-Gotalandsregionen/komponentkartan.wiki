@@ -16,6 +16,7 @@ Filter tag kan vara bra att använda i de fall det finns många sökkriterier. D
 
 
 _Tillgänglighetskrav_
+
 När en filtertag är i fokus:
 * Man ska kunna använda tangentbordet för att kunna klicka på filtertaggen.
 * Space: aktiverar filter tag (tar bort det filtret)
