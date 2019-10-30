@@ -6,7 +6,7 @@
 [Testguide](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Testguide)<br>
 
 # Komponenter
-[Kryssruta](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Kryssruta)<br>
+[Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
 [Huvud & Huvudmeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Huvud-&-Huvudmeny)<br>
 [Button](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Button)<br>
 [Dropdown Select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-Select)<br>
