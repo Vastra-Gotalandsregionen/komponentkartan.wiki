@@ -1,4 +1,4 @@
-# Användningsområden
+# Användningsområde
 Knappar används som "call to actions"(uppmaning till handling). Det finns olika visuella vikter på knapparna beroende på i vilket syfte den ska användas. 
 
 Det finns olika nivåer av knappar för att minska misstag vid definitiva val och för att minska eller öka den visuella vikten vid fall där det finns andra valmöjligheter vid behov. För avbryt/spara -fall följs det logiska flödet med att dialogen eller ytan som är aktiv ”avslutas” med en slutsats, alltså spara. 
