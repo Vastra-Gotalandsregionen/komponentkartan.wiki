@@ -20,7 +20,6 @@ Ett inputfält ska indikera vad för typ av inmatning som ska ske. Om inputfält
   * Endast siffror
   * Endast bokstäver
   * Format
-* **Readonlyläge finns för input** vet inte än hur vi gör med readonly
 * Det finns ett inaktivt läge för input
 * Vid readonly visas innehåll utan “ram”
 * Möjlighet att höger och vänsterställa värdet i inputfältet
