@@ -1,4 +1,4 @@
-# Användningsområden
+# Användningsområde
 En dropdown(dropdown select) används främst vid många alternativ och det är möjligt att låta användaren välja ett alternativ i dropdown eller flera. Om de tillgängliga alternativen är fler än 20 så visas även ett sökfält i dropdownen som gör det enklare att hitta bland alternativen. Detta gäller både för dropdown multi och dropdown enkel.
 <br>
 
