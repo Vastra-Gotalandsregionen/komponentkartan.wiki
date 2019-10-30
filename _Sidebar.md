@@ -12,7 +12,7 @@
 [Dropdown Select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-Select)<br>
 [Radiobutton](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radiobutton)<br>
 [Modal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal)<br>
-[Datumväljare](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Datumv%C3%A4ljare)<br>
+[Datepicker](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Datepicker)<br>
 [Input](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Input)<br>
 [Search results](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Search-results)<br>
 ***
