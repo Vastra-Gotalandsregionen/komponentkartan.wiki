@@ -8,7 +8,7 @@ Kallas ibland Auto complete i andra designsystem. Tillsammans med textfält kall
 
 ![Search result@2x](https://user-images.githubusercontent.com/24866102/64415920-79e17000-d096-11e9-9a88-1a0d58810ef5.png)
 
-# Kravspec
+# Kravspecifikation
 * Alternativ visas som enkla rader eller med en stödjande extrarad. En lång alternativtext visas på flera rader.
 * Markering visas som en rektangel i vänsterkant på hela resultatträffen, oavsett antal rader.
 * _Search result_ är 330 px bred i stora och lilla storleken.
@@ -18,7 +18,7 @@ Kallas ibland Auto complete i andra designsystem. Tillsammans med textfält kall
 * Det är upp till implementatören att utforma den övre stödtexten.
 * Det är upp till implementatören vad som händer då inga träffar finns, detta beror på system och situation
 
-## WCAG
+## Tillgänglighetskrav
 * Space och Enter väljer fokuserat val.
 * Piltangenter navigerar i listan.
 * Piltangenter loopar runt då listans slut nås. _Detta är inkonsekvent mot hur Dropdown select har implementerat en Listbox_
