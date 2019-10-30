@@ -8,7 +8,7 @@
 # Komponenter
 [Kryssruta](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Kryssruta)<br>
 [Huvud & Huvudmeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Huvud-&-Huvudmeny)<br>
-[Knapp](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Knapp)<br>
+[Button](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Button)<br>
 [Rullgardinsmeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Rullgardinsmeny)<br>
 [Radioknapp](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radioknapp)<br>
 [Modal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal)<br>
