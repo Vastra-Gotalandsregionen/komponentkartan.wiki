@@ -7,10 +7,10 @@ Under 2019 har följande datum satt för release av major-versioner
 * Version 6: mitten av november, 2019 (Preliminärt)
 
 ### Version 6
-* Fokus på lista
+* Fokus på lista, ny komponent "grid"
+* Justering av storlekar på dropdown, datepicker och input, med möjlighet att fritt sätta storlek.
 * Angular 8.0
 * Rättning av buggar
-* Justering av storlekar på dropdown, datepicker och input, med möjlighet att fritt sätta storlek.
 
 ### Version 5
 * Datepicker (bla. monthpicker försvinner och ersätts med en datepicker) *Breaking changes*
