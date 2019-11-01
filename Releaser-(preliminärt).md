@@ -4,13 +4,13 @@ Komponentkartan kommer släppas i major-version fyra gånger per år, förutsatt
 ## Planerade releaser
 Under 2019 har följande datum satt för release av major-versioner
 * Version 5: juni 2019 - [se changelog.](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/CHANGELOG.md)<br>
-* Version 6: X oktober 2019 (Preliminärt)
+* Version 6: mitten av november, 2019 (Preliminärt)
 
 ### Version 6
 * Fokus på lista
 * Angular 8.0
 * Rättning av buggar
-* 
+* Justering av storlekar på dropdown, datepicker och input, med möjlighet att fritt sätta storlek.
 
 ### Version 5
 * Datepicker (bla. monthpicker försvinner och ersätts med en datepicker) *Breaking changes*
