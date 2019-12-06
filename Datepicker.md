@@ -11,7 +11,7 @@ För att datumväljaren ska bli förståelig för användare som använder skär
 ![Datepicker-rätt-å-fel](https://user-images.githubusercontent.com/35460884/64021244-ca574b80-cb33-11e9-8aff-2bcb65daa2a2.png)
 
 # Kravspecifikation
-* Datumväljaren består av ett litet inmatningsfält (input) och ikon som visar att det är en kalender.
+* Datumväljaren består av ett inmatningsfält (input) och ikon som visar att det är en kalender.
 * Datumväljaren gör det möjligt att välja dag, månad och år.
 * I inmatningsfältet visas en platshållare som indikerar önskad format – ÅÅMMDD.
 * Förvalt är att textinmatning av datum tillåts. Vid klick på kontrollen ställer sig markören i textfältet och kalendervyn öppnas. När fältet är fokuserat, kan man börja skriva in text. Platshållaren visas tills användaren skrivit in något.
@@ -39,8 +39,7 @@ För att datumväljaren ska bli förståelig för användare som använder skär
 ## Styling
 * Datumväljaren följer färgtema.
 * Datumväljaren har en fast höjd på 30 px.
-* Under brytgränsen är datumväljaren 160 px bred.
-* Över brytgränsen är datumväljaren 180 px bred.
+* Under brytgränsen är datumväljaren 170 px bred.
 * Alternativ i popup-kalendern kan ha följande lägen: inactive, current (idag/denna månad/detta år), selected, focused och hover. 
 * Vid övergång mellan aktivt och inaktivt läge skall den animeras med fade.
 * I readonly visas samma text, men ram försvinner.
