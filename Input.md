@@ -13,7 +13,6 @@ Det går att lägga på validering på inputkomponenten som maxantal, endast sif
 * Har en fast höjd på 30 px
 * Finns i en defaultstorlek
   * 270 px i bredd innan brytgräns
-  * 287 px i bredd efter brytgräns
 * Det är möjligt att definiera egen bredd på inputfältet vid behov
 * Det går att visa felmeddelande i anknytning till input
 * Det finns ett inaktivt läge för input
