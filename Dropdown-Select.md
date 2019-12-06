@@ -12,13 +12,12 @@ Exempel på öppen och stängd dropdown.<br>
 
 # Kravspecifikation
 - Följer tema
-- Finns i två storlekar<br>
+- Finns i två defaultstorlekar<br>
 *Liten*<br>
-  - 160 px i bredd innan brytgräns
-  - 180? px i bredd efter brytgräns<br>
+  - 180 px i bredd innan brytgräns<br>
 *Stor*<br>
-  - 270 px i bredd innan brytgräns
   - 287 px i bredd efter brytgräns
+- Det går att definiera egen storlek
 - Vid fler än 20 alternativ visas sökfält i dropdownen
 - Sökfältet i dropdown filtrerar alternativen allteftersom användaren fyller i sökordet bokstav för bokstav
 - Listan(alternativen) tillhörande dropdown har en maxhöjd och innan dess anpassa sig till antalet alternativ i listan
