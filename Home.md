@@ -2,7 +2,7 @@
 Designsystemet hjälper utvecklingsteam att snabbt bygga upp webbaserade system med hjälp av färdiga och kvalitetskontrollerade komponenter som hålls uppdaterade över tid.
 
 ## Nästa release, 6.0
-Planerad till mitten av november 2019<br>
+Planerad till December 2019<br>
 [Mer om releaser](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Releaser-(prelimin%C3%A4rt))
 
 ## Användbarhet och tillgänglighet
