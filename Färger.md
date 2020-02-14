@@ -7,4 +7,5 @@ Temafärgerna i Komponentkartan finns i tre nyanser: primär, sekundär och dimm
 För varje applikation väljs en temafärg som sedan ger viktiga interaktiva element färg. Temafärgen visas även på banner och meny.
 
 **Bild på temafärgerna här**
+![](https://user-images.githubusercontent.com/35460884/74524698-d6876780-4f1f-11ea-8322-936fe0801cf7.png)
 Bilden visar temafärgerna och vilka varianter av text och ikoner som får visas på dem.
