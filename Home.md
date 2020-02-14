@@ -1,8 +1,9 @@
 # Komponentkartan – ett designsystem för specifika applikationer framtagna inom VGR
 Designsystemet hjälper utvecklingsteam att snabbt bygga upp webbaserade system med hjälp av färdiga och kvalitetskontrollerade komponenter som hålls uppdaterade över tid.
 
-## Nästa release, 6.0
-Planerad till December 2019<br>
+## Release, 6.0
+Released<br>
+
 [Mer om releaser](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Releaser-(prelimin%C3%A4rt))
 
 ## Användbarhet och tillgänglighet
