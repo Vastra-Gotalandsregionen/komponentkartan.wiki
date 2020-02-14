@@ -2,9 +2,9 @@
 Komponentkartan kommer släppas i major-version fyra gånger per år, förutsatt att det finns någon funktionalitet som leder till breaking changes. 
 
 ## Planerade releaser
-Under 2019 har följande datum satt för release av major-versioner
-* Version 5: juni 2019 - [se changelog.](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/CHANGELOG.md)<br>
-* Version 6: mitten av november, 2019 (Preliminärt)
+Under 2020 har följande preleminärdatum satt för release av major-versioner
+* Version 7: April-maj 2020 <br>
+* Version 8: Oktober, 2020 (Preliminärt)<br>
 
 ### Version 6
 * Fokus på lista, ny komponent "grid"
