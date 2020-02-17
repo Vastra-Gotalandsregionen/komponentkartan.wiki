@@ -8,5 +8,28 @@ Temafärgerna finns i tre nyanser: primär, sekundär och dimmad. Den primära n
 Bilden nedan visar temafärgernas HEX-koder.
 ![](https://user-images.githubusercontent.com/35460884/74524698-d6876780-4f1f-11ea-8322-936fe0801cf7.png)
 
-Bilden nedan visar temafärgerna och vilka varianter av text och ikoner som får visas på dem.
+Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
 ![](https://user-images.githubusercontent.com/35460884/74524696-d6876780-4f1f-11ea-9bc9-6a75c5c4794e.png)
+
+# UI-färger
+Det finns färger som används på gränssnittselement och texter som är gemensamma för alla teman. De är utvalda för att vara i tydlig kontrast mot temafärgerna. De används på följande sätt: 
+* Bakgrundsfärgen är den färgen som används som bakgrund för hela sidan när du använder Komponentkartan.  
+* Fokusfärgen används när element i gränssnittet fokuseras
+* Success används för att visa att något har lyckats, t.ex. att en användare har lagts till. 
+* Fail, primär används för att visa att något är fel, t.ex. om man har matat in information på ett felaktigt format. 
+* Fail, sekundär används som bakgrund till den primära fail-färgen.
+* Svart används främst till text men även former och ikoner. 
+* Vit används för att rama in innehåll i page-blocks, page-header etc.
+* Grå, primär används för inaktiva texter och komponenter, men kan även användas i illustrationer eller likande när svart blir för starkt.
+* Grå, sekundär används på likande sätt som den primära grå, men den får inte användas på text.
+* Grå, dimmad används på likande sätt som den primära grå, men den får inte användas på text.
+
+Bilden nedan visa UI-färgernas HEX-koder.
+![](https://user-images.githubusercontent.com/35460884/74524703-d7b89480-4f1f-11ea-8dce-75d109d02040.png)
+
+
+Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
+![](https://user-images.githubusercontent.com/35460884/74524704-d7b89480-4f1f-11ea-88e4-3c672061e0f7.png)
+
+
+
