@@ -37,3 +37,13 @@ Text ska ha hög läsbarhet och det är därför viktigt att textens färg har h
 På vit bakgrund får svart och inaktiv text (och ikoner) visas.
 ![](https://user-images.githubusercontent.com/35460884/74635653-bdbcc300-5166-11ea-8c2d-367859bfbd43.png)
 
+# Komplementfärger
+Utöver dekorfärgerna finns även ett antal komplementfärger i den visuella profilen; beige, grön, lime, orange, rosa, lila, röd och turkos. Komplementfärgerna används för att färgsätta visuella objekt som ikoner och grafer som är stödjande information. De får inte användas på interaktiva element som t.ex. knappar, då används temafärgen istället.
+
+Bilden nedan visar komplementfärgerna och deras HEX-koder.
+![](https://user-images.githubusercontent.com/35460884/74524694-d5563a80-4f1f-11ea-9ea1-868a65ad1290.png)
+
+
+Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
+![](https://user-images.githubusercontent.com/35460884/74524688-d4250d80-4f1f-11ea-82d1-99a838eeb525.png)
+
