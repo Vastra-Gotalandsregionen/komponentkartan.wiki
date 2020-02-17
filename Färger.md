@@ -35,5 +35,5 @@ Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
 Text ska ha hög läsbarhet och det är därför viktigt att textens färg har hög kontrast mot sin bakgrund. Främst används en svart färg på text, men i vissa komponenter används även vit text. Placeholdertext eller inaktiva element med text får visas med lägre kontrast och då används den primära grå färgen. 
 
 På vit bakgrund får svart och inaktiv text (och ikoner) visas.
-![](https://user-images.githubusercontent.com/35460884/74524701-d71ffe00-4f1f-11ea-9ee1-9bd8ccd83078.pn)
+![](https://user-images.githubusercontent.com/35460884/74524701-d71ffe00-4f1f-11ea-9ee1-9bd8ccd83078.png)
 
