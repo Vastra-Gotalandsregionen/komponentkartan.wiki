@@ -22,4 +22,3 @@ Under 2020 har följande preleminärdatum satt för release av major-versioner
 #### Test för release 5
 Inför major-realese den 22 maj kommer manuella utforskande tester att utgöra regressionstester inför realese och endast uppenbara fel/buggar kommer att upptäckas.
 
-**OBS detta är en uppskattning**
