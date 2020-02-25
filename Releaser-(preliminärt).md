@@ -6,6 +6,11 @@ Under 2020 har följande preleminärdatum satt för release av major-versioner
 * Version 7: April-maj 2020 (Preliminärt)<br>
 * Version 8: Oktober, 2020 (Preliminärt)<br>
 
+### Version 7
+* Angular 9.0
+* Möjligt att sätta komponenter i fokus programmatiskt
+* Göra close-button lock-button deprecated
+
 ### Version 6
 * Fokus på lista, ny komponent "grid"
 * Justering av storlekar på dropdown, datepicker och input, med möjlighet att fritt sätta storlek.
