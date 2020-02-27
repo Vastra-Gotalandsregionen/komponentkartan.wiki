@@ -8,6 +8,7 @@ Under 2020 har följande preleminärdatum satt för release av major-versioner
 
 ### Version 7
 * Angular 9.0
+* Fokus på Input 
 * Möjligt att sätta komponenter i fokus programmatiskt
 * Göra close-button lock-button deprecated
 
