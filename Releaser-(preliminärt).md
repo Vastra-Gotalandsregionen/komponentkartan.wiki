@@ -1,5 +1,5 @@
 # Releaser för Komponentkartan
-Komponentkartan kommer släppas i major-version fyra gånger per år, förutsatt att det finns någon funktionalitet som leder till breaking changes. 
+Komponentkartan kommer släppas i major-version två till fyra gånger per år, förutsatt att det finns någon funktionalitet som leder till breaking changes. 
 
 ## Planerade releaser
 Under 2020 har följande preleminärdatum satt för release av major-versioner
