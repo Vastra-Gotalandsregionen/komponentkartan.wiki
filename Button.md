@@ -23,6 +23,7 @@ Negativa fall:<br>
 ### Primärknapp
 * Knappen följer färgens tema.
 * Knappens bredd anpassas efter längden på texten. 
+* Hörnens rundning är 4 px på alla typer av knappar.
 * Knappens bredd styrs av texten:
 * 18 px marginal på båda sidor innan brytgräns. 
 * 22 px marginal på båda sidor efter brytgräns. 
