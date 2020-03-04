@@ -27,7 +27,7 @@ Negativa fall:<br>
 * 18 px marginal på båda sidor innan brytgräns. 
 * 22 px marginal på båda sidor efter brytgräns. 
 * Minsta storlek på primärknappens bakgrund är 87 px.
-* Om knappen bara är en ikon ska inte bakgrunden vara 87 px 
+* Om knappen bara är en ikon ska inte bakgrunden vara 87 px bred.
 * Knappens textstorlek är brödtext och följer brytgräns.
 * Knappens höjd är fast på 30 px oavsett brytgräns.
 * Knappen kan innehålla:
