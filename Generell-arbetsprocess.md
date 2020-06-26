@@ -1,7 +1,14 @@
 För att driva arbetet framåt med komponentkartan finns en struktur för att diskutera olika typer av frågor i olika forum. Dessa tillfällen benämner vi som tekniska möten och UX-möten.
 
+Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Därför finns det dels möten att framföra nya features eller behov på. Men för att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även följande förfarande för att rätta saker när man jobbar i respektive projekt som använder komponenterna.
+
+* Om du hittar en bugg som du behöver fixad för att komma vidare, släng då ett meddelande i slack-kanalen (#komponentkartan) för att visa problemet och din föreslagna lösning. 
+* Kolla om det inte är några synpunkter, gör fixen den för att komma vidare i ditt arbete.
+* Se till att din bugfix är isolerad, dvs comitta bara fixen och inte massa annat så att man lätt kan rulla tillbaka om något skulle vara problematiskt. 
+* Om du känner dig ovan vid att jobba i komponentkartan, ta då tag i någon av utvecklarna som jobbat mycket med kartan. Ju fler som känner sig hemma i kodbasen och kan hjälpa till desto bättre. 
+
 ### Tekniska möten
-En timme/vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys, tekniska förbättringar och andra tekniska frågor. 
+En timme/varannan vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys, tekniska förbättringar och andra tekniska frågor. 
 
 ### UX-möten
 Två timmar/vecka deltar UX designers från respektive projekt där vi diskuterar designrelaterade frågor, vad som händer i respektive projekt, vad som kommer i respektive projekt framåt och generella mönster. 
