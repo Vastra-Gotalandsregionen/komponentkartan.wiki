@@ -20,6 +20,7 @@ Det finns färger som används på gränssnittselement och texter som är gemens
 * Fail, sekundär används som bakgrund till den primära fail-färgen.
 * Svart används främst till text men även former och ikoner. 
 * Vit används för att rama in innehåll i page-blocks, page-header etc.
+* Grå, mörk används för platshållare-text, men kan även användas i illustrationer eller likande när svart blir för starkt.
 * Grå, primär används för inaktiva texter och komponenter, men kan även användas i illustrationer eller likande när svart blir för starkt.
 * Grå, sekundär används på likande sätt som den primära grå, men den får inte användas på text.
 * Grå, dimmad används på likande sätt som den primära grå, men den får inte användas på text.
@@ -32,15 +33,15 @@ Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
 ![](https://user-images.githubusercontent.com/35460884/74524704-d7b89480-4f1f-11ea-88e4-3c672061e0f7.png)
 
 ## Färg på text 
-Text ska ha hög läsbarhet och det är därför viktigt att textens färg har hög kontrast mot sin bakgrund. Främst används en svart färg på text, men i vissa komponenter används även vit text. Placeholdertext eller inaktiva element med text får visas med lägre kontrast och då används den primära grå färgen. 
+Text ska ha hög läsbarhet och det är därför viktigt att textens färg har hög kontrast mot sin bakgrund. Främst används en svart färg på text, men i vissa komponenter används även vit text. Platshållare-text har fått en egen kulör. Inaktiv text ha lägre kontrast och då används den primära grå färgen. 
 
-På vit bakgrund får svart och inaktiv text (och ikoner) visas.
+På vit bakgrund får svart, mörk grå och primär grå visas.
 ![](https://user-images.githubusercontent.com/35460884/74635653-bdbcc300-5166-11ea-8c2d-367859bfbd43.png)
 
-# Komplementfärger
-Utöver dekorfärgerna finns även ett antal komplementfärger i den visuella profilen; beige, grön, lime, orange, rosa, lila, röd och turkos. Komplementfärgerna används för att färgsätta visuella objekt som ikoner och grafer som är stödjande information. De får inte användas på interaktiva element som t.ex. knappar, då används temafärgen istället.
+# Varumärkesfärger
+Utöver dekorfärgerna finns även ett antal andra varumärkesfärger i den visuella profilen; beige, grön, lime, orange, rosa, lila, röd och turkos. Varumärkesfärgerna används för att färgsätta visuella objekt som ikoner och grafer som är stödjande information. De får inte användas på interaktiva element som t.ex. knappar, då används temafärgen istället.
 
-Bilden nedan visar komplementfärgerna och deras HEX-koder.
+Bilden nedan visar varumärkesfärgerna och deras HEX-koder.
 ![](https://user-images.githubusercontent.com/35460884/74524694-d5563a80-4f1f-11ea-9ea1-868a65ad1290.png)
 
 
