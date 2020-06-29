@@ -1,5 +1,5 @@
 # Information
-[Start](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Start) <br>
+[Start](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki) <br>
 [Inspiration om designsystem](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Inspiration-om-designsystem)<br>
 [Releaser](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Releaser-(prelimin%C3%A4rt))<br>
 [Generell arbetsprocess](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Generell-arbetsprocess)<br>
