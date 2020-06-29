@@ -9,7 +9,7 @@ Bilden nedan visar temafärgernas HEX-koder.
 ![temafärger-färgkoder](https://user-images.githubusercontent.com/35460884/85982437-18eca500-b9e6-11ea-8be4-ad0c5bb17b56.png)
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
-![](https://user-images.githubusercontent.com/35460884/74524696-d6876780-4f1f-11ea-9bc9-6a75c5c4794e.png)
+![temafärger-kontrast](https://user-images.githubusercontent.com/35460884/74524696-d6876780-4f1f-11ea-9bc9-6a75c5c4794e.png)
 
 # UI-färger
 Det finns färger som används på gränssnittselement och texter som är gemensamma för alla teman. De är utvalda för att vara i tydlig kontrast mot temafärgerna. De används på följande sätt: 
