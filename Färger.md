@@ -6,7 +6,7 @@ Temafärgerna används för att färgsätta applikationer som utvecklas inom Vä
 Temafärgerna finns i tre nyanser: primär, sekundär och dimmad. Den primära nyansen är tagen från den visuella profilen. Den sekundära nyansen är 70 % av den primära och den dimmade är 10 % av den primära. Dock har vissa nyanser anpassats så att intrycket blir att alla sekundära (och dimmade) nyanser har samma kulörthet.
 
 Bilden nedan visar temafärgernas HEX-koder.
-![](https://user-images.githubusercontent.com/35460884/74524698-d6876780-4f1f-11ea-8322-936fe0801cf7.png)
+![temafärger-färgkoder](https://user-images.githubusercontent.com/35460884/85982437-18eca500-b9e6-11ea-8be4-ad0c5bb17b56.png)
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
 ![](https://user-images.githubusercontent.com/35460884/74524696-d6876780-4f1f-11ea-9bc9-6a75c5c4794e.png)
