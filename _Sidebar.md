@@ -14,7 +14,7 @@
 [Marginaler och brytgräns](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Marginaler-och-brytgr%C3%A4ns)<br> 
 
 # Komponenter
-### Knappar
+**Knappar**
 [Button](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Button)<br>
 [Back-to-top](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Back-to-top)<br>
 
