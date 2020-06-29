@@ -5,6 +5,15 @@ Storlek på brödtext och rubriker anpassas efter fönstrets bredd i två steg. 
 För tryckt material ska Frutiger och Garamond om dessa finns att tillgå. Då detta inte varit fallet bör Calibri användas istället för Frutiger och Times New Roman istället för Garamond. 
 
 Textstilar i liten storlek:
-# Rubrik 1
-Storlek: 25 px
-Färger: Svart, vit
+**Rubrik 1**
+Storlek: 25px
+Färger: Svart
+Styling: Normal
+Textjustering: Höger i <vgr-page-header> men tillåts i andra justeringar också
+
+**Rubrik 2**
+Storlek: 18px
+Färger: Svart
+Styling: Fet
+Textjustering: alla alternativ tillåts
+
