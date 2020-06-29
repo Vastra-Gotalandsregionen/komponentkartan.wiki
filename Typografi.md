@@ -8,35 +8,35 @@ Textstilar i liten storlek:
 
 **Rubrik 1** <br>
 Storlek: 25px <br>
-Färger: Svart <br>
+Färger: Svart (#151515) <br>
 Styling: Normal <br>
 Textjustering: Höger i <vgr-page-header> men tillåts i andra justeringar också <br>
 
 
 **Rubrik 2** <br>
 Storlek: 18px <br>
-Färger: Svart<br>
+Färger: Svart (#151515)<br>
 Styling: Fet <br>
 
 
 **Rubrik 3** <br>
 Storlek: 18px <br>
-Färger: Svart<br>
+Färger: Svart (#151515)<br>
 Styling: Normal <br>
 
 
 **Rubrik 4**<br>
 Storlek: 16px <br>
-Färger: Svart<br>
+Färger: Svart (#151515)<br>
 Styling: Fet <br>
 
 **Brödtext**<br>
 Storlek: 16px <br>
-Färger: Svart, vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
+Färger: Svart (#151515), vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
 Styling: Normal, Fet, Kursiv <br>
 
 **Liten text/hjälptext**<br>
 Storlek: 13px <br>
-Färger: Svart, vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
+Färger: Svart (#151515), vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
 Styling: Normal, Fet, Kursiv <br>
 
