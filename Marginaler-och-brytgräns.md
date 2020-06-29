@@ -4,8 +4,8 @@ Liten storlek är bredd mellan 1366px och 1458px, stor storlek är bredd över 1
 Minsta upplösning för som stödjs är 1366x768.
 
 > Som designer kan du utgå från följande avstånd när du designar: <br>
-> * 20px mellan interaktiva element och layout-element (header, menu, block...) 
-> * 10px (lilla läget) inom ett layout-element 
+> * 20px mellan interaktiva element  
+> * 10px (lilla läget) mellan element
 > * 6px mellan texter som staplas vertikalt eller mellan ikon och text som hänger ihop horisontellt
 > * 2px mellan etikett och element om de staplas vertikalt
  
