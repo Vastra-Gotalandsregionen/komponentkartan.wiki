@@ -25,6 +25,12 @@
 [Grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid)<br>
 [Back-to-top](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Back-to-top)<br>
 
-# Sidor
-[Startsidan] <br>
+# Mönster
+[Startsida] <br>
+[Portal]<br>
+[Sökning]<br>
+[Listor]<br>
+[Formulär]<br>
+[Spara/Avbryt]<br>
+
 ***
