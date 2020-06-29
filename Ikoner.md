@@ -13,3 +13,6 @@ När ikonen används för att förstärka en text behöver skärmläsaren inte l
 Enligt WCAG 2.1 ska icke-textelement ha en hög kontrast mot sin bakgrund så att personer med nedsatt syn kan läsa och tolka dem. För att uppnå detta kriterie ska ikonerna endast ha färger med god kontrast mot bakgrunden. I Komponentkartans färgkarta är dessa färger de primära färgerna, success, fail och textfärgen.
 
 Mer information om kontrast finns på: https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html
+
+## Hur olika ikoner används
+Här planerar vi att beskriva vilka ikoner vi brukar använda i Komponentkartan och vad de då symboliserar. T.ex. använder vi en symbol av ett gem för att visa att en fil är kopplad till något. 
