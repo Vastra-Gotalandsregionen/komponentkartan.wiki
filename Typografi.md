@@ -4,5 +4,6 @@ Storlek på brödtext och rubriker anpassas efter fönstrets bredd i två steg. 
 
 För tryckt material ska Frutiger och Garamond om dessa finns att tillgå. Då detta inte varit fallet bör Calibri användas istället för Frutiger och Times New Roman istället för Garamond. 
 
-Textstilar:
-* <span style="font-family:Calibri; font-size:16px;"> Brödtext </span>
+Textstilar i liten storlek:
+* <span style = "font-family: Calibri, san-serif; font-size: 25px; color: #151515;"> Rubrik 1, 25px </span> 
+* <span style="font-family:Calibri; font-size:16px;"> Brödtext 16px </span>
