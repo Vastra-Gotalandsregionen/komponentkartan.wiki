@@ -24,4 +24,7 @@
 [Search results](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Search-results)<br>
 [Grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid)<br>
 [Back-to-top](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Back-to-top)<br>
+
+# Sidor
+[Startsidan] <br>
 ***
