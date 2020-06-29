@@ -10,7 +10,7 @@
 [Typografi](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Typografi) <br>
 [Ikoner](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Ikoner) <br>
 [Layout](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Layout)<br>
-[Marginaler och brytgräns]<br> 
+[Marginaler och brytgräns](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Marginaler-och-brytgr%C3%A4ns)<br> 
 
 # Komponenter
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
