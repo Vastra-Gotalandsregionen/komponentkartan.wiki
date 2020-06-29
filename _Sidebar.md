@@ -4,8 +4,13 @@
 [Generell arbetsprocess](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Generell-arbetsprocess)<br>
 [Arbetsprocess - Branchstrategi](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Arbetsprocess---Branchstrategi)<br>
 [Testguide](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Testguide)<br>
-[Färger](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/F%C3%A4rger)<br>
 
+# Visuellt
+[Färger](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/F%C3%A4rger)<br>
+[Typografi]<br>
+[Ikoner]<br>
+[Layout]<br>
+[Marginaler och brytgräns]<br> 
 
 # Komponenter
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
