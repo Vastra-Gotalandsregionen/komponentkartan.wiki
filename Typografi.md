@@ -6,4 +6,4 @@ För tryckt material ska Frutiger och Garamond om dessa finns att tillgå. Då d
 
 Textstilar i liten storlek:
 * <span style = "font-family: Calibri, san-serif; font-size: 25px; color: #151515;"> Rubrik 1, 25px </span> 
-* <span style="font-family:Calibri; font-size:16px;"> Brödtext 16px </span>
+* <span style="font-family:Calibri; font-size:30px;"> Brödtext 16px </span>
