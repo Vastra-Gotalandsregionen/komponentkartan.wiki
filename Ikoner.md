@@ -1,4 +1,4 @@
-Ikonerna som används i Komponentkartan kommer från [Font Awesome](https://fontawesome.com/icons?d=gallery)och den som använder sig av designsystemet kan anropa alla ikoner som är gratis.  
+Ikonerna som används i Komponentkartan kommer från [Font Awesome](https://fontawesome.com/icons?d=gallery) och den som använder sig av designsystemet kan anropa alla ikoner som är gratis.  
 
 # Att använda ikoner
 Ikoner bör användas i kombination med text i första hand, då ikoner kan vara svåra att tolka när de står själva. De bör alltså användas för att förstärka ett budskap snarare än att förmedla det.
