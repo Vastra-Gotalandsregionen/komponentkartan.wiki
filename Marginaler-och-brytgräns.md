@@ -1,6 +1,8 @@
 Komponenterna är definierade utifrån två fasta bredder. Dessa slår igenom automatiskt med skärmens upplösning. Storleken styr fontstorlekar, marginaler, padding och komponenters storlek. Marginaler för den minsta upplösningen är generellt 10 px på och ökar till 20 px på den större storleken. Samma avstånd för båda storlekarna är att innehållsdelen är 20 px från header och meny oavsett brytgräns. Headern växer alltid i bredd efter webbläsarens fönster medans vänstermeny och innehåll och komponenter har ovan nämnda fasta format att växa efter.
 
-> Som designer kan du utgå från följande avstånd när du designar:
+> Som designer kan du utgå från följande avstånd när du designar: <br>
+> * 20px mellan interaktiva element och layout-element (header, menu, block...)
+ 
 
 
 Liten storlek är bredd mellan 1366px och 1458px, stor storlek är bredd över 1458px.
