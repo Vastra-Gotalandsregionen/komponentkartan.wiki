@@ -1,0 +1,1 @@
+Här kommer det beskrivas vilka element som finns på varje sida och hur de förhåller sig till varandra.
