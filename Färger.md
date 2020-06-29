@@ -26,17 +26,17 @@ Det finns färger som används på gränssnittselement och texter som är gemens
 * Grå, dimmad används på likande sätt som den primära grå, men den får inte användas på text.
 
 Bilden nedan visa UI-färgernas HEX-koder.
-![](https://user-images.githubusercontent.com/35460884/74524703-d7b89480-4f1f-11ea-8dce-75d109d02040.png)
+![UI-färger koder](https://user-images.githubusercontent.com/35460884/85982570-5ea96d80-b9e6-11ea-8a02-16f73b9aeba6.png)
 
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
-![](https://user-images.githubusercontent.com/35460884/74524704-d7b89480-4f1f-11ea-88e4-3c672061e0f7.png)
+![UI-färger kontrast](https://user-images.githubusercontent.com/35460884/85982598-6cf78980-b9e6-11ea-9b6c-b0312863e8db.png)
 
 ## Färg på text 
 Text ska ha hög läsbarhet och det är därför viktigt att textens färg har hög kontrast mot sin bakgrund. Främst används en svart färg på text, men i vissa komponenter används även vit text. Platshållare-text har fått en egen kulör. Inaktiv text ha lägre kontrast och då används den primära grå färgen. 
 
 På vit bakgrund får svart, mörk grå och primär grå visas.
-![](https://user-images.githubusercontent.com/35460884/74635653-bdbcc300-5166-11ea-8c2d-367859bfbd43.png)
+![texter på vit bakgrund](https://user-images.githubusercontent.com/35460884/85982678-88fb2b00-b9e6-11ea-8600-b89e49288706.png)
 
 # Varumärkesfärger
 Utöver dekorfärgerna finns även ett antal andra varumärkesfärger i den visuella profilen; beige, grön, lime, orange, rosa, lila, röd och turkos. Varumärkesfärgerna används för att färgsätta visuella objekt som ikoner och grafer som är stödjande information. De får inte användas på interaktiva element som t.ex. knappar, då används temafärgen istället.
