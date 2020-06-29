@@ -14,11 +14,11 @@
 [Marginaler och brytgräns](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Marginaler-och-brytgr%C3%A4ns)<br> 
 
 # Komponenter
-## Knappar
+### Knappar
 [Button](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Button)<br>
 [Back-to-top](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Back-to-top)<br>
 
-##Formulär
+### Formulär
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
 [Radiobutton](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radiobutton)<br>
 [Dropdown Select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-Select)<br>
@@ -26,7 +26,7 @@
 [Input](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Input)<br>
 [Search results](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Search-results)<br>
 
-## Layout
+### Layout
 [Huvud & Huvudmeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Huvud-&-Huvudmeny)<br>
 [Modal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal)<br>
 [Grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid)<br>
