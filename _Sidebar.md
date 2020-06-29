@@ -8,7 +8,7 @@
 # Visuellt
 [Färger](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/F%C3%A4rger)<br>
 [Typografi](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Typografi) <br>
-[Ikoner]<br>
+[Ikoner]https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Ikoner <br>
 [Layout]<br>
 [Marginaler och brytgräns]<br> 
 
