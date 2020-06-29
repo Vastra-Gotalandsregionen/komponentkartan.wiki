@@ -25,6 +25,7 @@
 [Datepicker](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Datepicker)<br>
 [Input](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Input)<br>
 [Search results](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Search-results)<br>
+[Filter tag] (https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Filter-tag) <br>
 
 **Layout** <br>
 [Huvud & Huvudmeny](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Huvud-&-Huvudmeny)<br>
