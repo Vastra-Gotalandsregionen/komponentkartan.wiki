@@ -6,6 +6,9 @@ För tryckt material ska Frutiger och Garamond om dessa finns att tillgå. Då d
 
 Textstilar i liten storlek: 
 
+.markdown-here-wrapper {
+  font-family: Calibri, sans;
+
 **Rubrik 1** <br>
 Storlek: 25px <br>
 Färger: Svart (#151515) <br>
@@ -39,4 +42,4 @@ Styling: Normal, Fet, Kursiv <br>
 Storlek: 13px <br>
 Färger: Svart (#151515), vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
 Styling: Normal, Fet, Kursiv <br>
-
+}
