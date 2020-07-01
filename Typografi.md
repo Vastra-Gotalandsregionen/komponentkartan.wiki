@@ -12,29 +12,29 @@ Färger: Svart (#151515) <br>
 Styling: Normal <br>
 
 
-![heading 2](https://user-images.githubusercontent.com/35460884/86254316-ebeeec80-bbb5-11ea-9662-2e99b03841c0.png)<br>
+![heading 2](https://user-images.githubusercontent.com/35460884/86254566-48520c00-bbb6-11ea-8a18-1f6c5aaa2141.png)<br>
 Storlek: 18px <br>
 Färger: Svart (#151515)<br>
 Styling: Fet <br>
 
 
-**Rubrik 3** <br>
+![heading 3](https://user-images.githubusercontent.com/35460884/86254567-48eaa280-bbb6-11ea-8904-e91ea158e620.png) <br>
 Storlek: 18px <br>
 Färger: Svart (#151515)<br>
 Styling: Normal <br>
 
 
-**Rubrik 4**<br>
+![heading 4](https://user-images.githubusercontent.com/35460884/86254569-48eaa280-bbb6-11ea-9251-13e3b5c182fc.png) <br>
 Storlek: 16px <br>
 Färger: Svart (#151515)<br>
 Styling: Fet <br>
 
-**Brödtext**<br>
+![body](https://user-images.githubusercontent.com/35460884/86254562-47b97580-bbb6-11ea-9574-f6b272cb8fe1.png) <br>
 Storlek: 16px <br>
 Färger: Svart (#151515), vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
 Styling: Normal, Fet, Kursiv <br>
 
-**Liten text/hjälptext**<br>
+![small](https://user-images.githubusercontent.com/35460884/86254573-4a1bcf80-bbb6-11ea-8ca0-14b2d6ac021c.png) <br>
 Storlek: 13px <br>
 Färger: Svart (#151515), vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
 Styling: Normal, Fet, Kursiv <br>
