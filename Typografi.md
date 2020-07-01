@@ -34,7 +34,7 @@ Storlek: 16px <br>
 Färger: Svart (#151515), vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
 Styling: Normal, Fet, Kursiv <br>
 
-![small](https://user-images.githubusercontent.com/35460884/86254573-4a1bcf80-bbb6-11ea-8ca0-14b2d6ac021c.png) <br>
+![small](https://user-images.githubusercontent.com/35460884/86254816-b39bde00-bbb6-11ea-9789-28f331653efd.png) <br>
 Storlek: 13px <br>
 Färger: Svart (#151515), vit, temats primära färg (på knappar), mörk grå för platshållartext, primär grå för inaktiva texter <br>
 Styling: Normal, Fet, Kursiv <br>
