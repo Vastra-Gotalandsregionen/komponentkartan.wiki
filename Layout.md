@@ -11,10 +11,10 @@ Alla sidor består av:
 * När sidan växer under fold (alltså det finns mer innehåll än vad som kan visas på skärmen) dyker en knapp upp för att ta användaren tillbaka till toppen på sidan. 
 
 **Bilden visar layout-elementen**
-![layout-page-block](https://user-images.githubusercontent.com/35460884/86251763-936a2000-bbb2-11ea-913f-044dc5a9b809.png)
+![layout-page-block](https://user-images.githubusercontent.com/35460884/86251763-936a2000-bbb2-11ea-913f-044dc5a9b809.png)<br>
 
-**Bilden visar när header-menu är utfälld**
-![layout-header-menu](https://user-images.githubusercontent.com/35460884/86251838-ae3c9480-bbb2-11ea-9f46-40c83d696aa3.png)
+**Bilden visar när header-menu är utfälld** <br>
+![layout-header-menu](https://user-images.githubusercontent.com/35460884/86251838-ae3c9480-bbb2-11ea-9f46-40c83d696aa3.png)<br>
 
 **Bilden visar en layout där komponenten grid har placerats i ett page-block**
 ![layout-grid](https://user-images.githubusercontent.com/35460884/86251597-5bfb7380-bbb2-11ea-9910-8557af98abe3.png)
