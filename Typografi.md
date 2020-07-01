@@ -6,14 +6,14 @@ För tryckt material ska Frutiger och Garamond om dessa finns att tillgå. Då d
 
 Textstilar i liten storlek: 
 
-**Rubrik 1** <br>
+![heading 1](https://user-images.githubusercontent.com/35460884/86254060-9e727f80-bbb5-11ea-9fb5-e6adb7efbcd3.png) <br>
 Storlek: 25px <br>
 Färger: Svart (#151515) <br>
 Styling: Normal <br>
 Textjustering: Höger i <vgr-page-header> men tillåts i andra justeringar också <br>
 
 
-**Rubrik 2** <br>
+![heading 2](https://user-images.githubusercontent.com/35460884/86254119-ae8a5f00-bbb5-11ea-96aa-5e0142c2ddad.png)<br>
 Storlek: 18px <br>
 Färger: Svart (#151515)<br>
 Styling: Fet <br>
