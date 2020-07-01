@@ -39,6 +39,5 @@
 [Sökning]<br>
 [Listor]<br>
 [Formulär]<br>
-[Spara/Avbryt]<br>
 
 ***
