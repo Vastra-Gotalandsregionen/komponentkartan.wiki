@@ -7,7 +7,8 @@ I vissa fall är det lämpligt att använda ikonen självstående, t.ex. för at
 
 Ikoner som förmedlar information behöver ha en hög kontrast mot sin bakgrund för att kunna läsas av användare som tittar på skärmen. Därför är det endast tillåtet att använda de primära färgerna i färgkartan på ikonerna. Undantaget är när ikonen ska reflektera ett inaktivt läge, då är det tillåtet att ha en lägre kontrast. Färgerna som är tillåtna begränsas av komponenten. <br>
 
-Exempel på ikoner: <br>
+*Exempel på ikoner:* <br>
+
 ![icons](https://user-images.githubusercontent.com/35460884/86257039-4dfd2100-bbb9-11ea-9e4f-bfc90c1b5c8d.png) <br>
 
 ## Tillgänglighet
