@@ -10,6 +10,15 @@ Alla sidor består av:
 * `vgr-action-panel` är behållare för innehåll som öppnas för att visas temporärt, t.ex. formulär. Notera att det även kan vara lämpligt att lägga formulär i andra komponenter, så som `vgr-grid` när formuläret används för att lägga till något i ett grid.
 * När sidan växer under fold (alltså det finns mer innehåll än vad som kan visas på skärmen) dyker en knapp upp för att ta användaren tillbaka till toppen på sidan. 
 
+**Bilden visar layout-elementen**
+![layout-page-block](https://user-images.githubusercontent.com/35460884/86251763-936a2000-bbb2-11ea-913f-044dc5a9b809.png)
+
+**Bilden visar när header-menu är utfälld**
+![layout-header-menu](https://user-images.githubusercontent.com/35460884/86251838-ae3c9480-bbb2-11ea-9f46-40c83d696aa3.png)
+
+**Bilden visar en layout där komponenten grid har placerats i ett page-block**
+![layout-grid](https://user-images.githubusercontent.com/35460884/86251597-5bfb7380-bbb2-11ea-9910-8557af98abe3.png)
+
 
 ### Att utreda
 * Bör huvudmenyn kunna döljas eller kollapsas?
