@@ -6,13 +6,13 @@ För tryckt material ska Frutiger och Garamond om dessa finns att tillgå. Då d
 
 Textstilar i liten storlek: 
 
-![heading 1](https://user-images.githubusercontent.com/35460884/86254060-9e727f80-bbb5-11ea-9fb5-e6adb7efbcd3.png) <br>
+![heading 1](https://user-images.githubusercontent.com/35460884/86254257-d974b300-bbb5-11ea-8243-6fcbad47d584.png)<br>
 Storlek: 25px <br>
 Färger: Svart (#151515) <br>
 Styling: Normal <br>
 
 
-![heading 2](https://user-images.githubusercontent.com/35460884/86254119-ae8a5f00-bbb5-11ea-96aa-5e0142c2ddad.png)<br>
+![heading 2](https://user-images.githubusercontent.com/35460884/86254316-ebeeec80-bbb5-11ea-9662-2e99b03841c0.png)<br>
 Storlek: 18px <br>
 Färger: Svart (#151515)<br>
 Styling: Fet <br>
