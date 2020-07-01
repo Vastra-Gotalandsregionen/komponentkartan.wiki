@@ -35,8 +35,8 @@ Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
 ## Färg på text 
 Text ska ha hög läsbarhet och det är därför viktigt att textens färg har hög kontrast mot sin bakgrund. Främst används en svart färg på text, men i vissa komponenter används även vit text. Platshållartext har fått en egen kulör. Inaktiv text ha lägre kontrast och då används den primära grå färgen. 
 
-På vit bakgrund får svart, mörk grå och primär grå visas.
-![texter på vit bakgrund](https://user-images.githubusercontent.com/35460884/85982678-88fb2b00-b9e6-11ea-8600-b89e49288706.png)
+På vit bakgrund får svart, mörk grå och primär grå visas. <br>
+![texter på vit bakgrund](https://user-images.githubusercontent.com/35460884/85982678-88fb2b00-b9e6-11ea-8600-b89e49288706.png)<br>
 
 # Varumärkesfärger
 Utöver dekorfärgerna finns även ett antal andra varumärkesfärger i den visuella profilen; beige, grön, lime, orange, rosa, lila, röd och turkos. Varumärkesfärgerna används för att färgsätta visuella objekt som ikoner och grafer som är stödjande information. De får inte användas på interaktiva element som t.ex. knappar, då används temafärgen istället.
