@@ -6,7 +6,7 @@ För tryckt material ska Frutiger och Garamond om dessa finns att tillgå. Då d
 
 Textstilar i liten storlek: 
 
-![heading 1](https://user-images.githubusercontent.com/35460884/86254257-d974b300-bbb5-11ea-8243-6fcbad47d584.png)<br>
+![heading 1](https://user-images.githubusercontent.com/35460884/86254396-06c16100-bbb6-11ea-906f-60a19232f248.png)<br>
 Storlek: 25px <br>
 Färger: Svart (#151515) <br>
 Styling: Normal <br>
