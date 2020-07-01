@@ -10,7 +10,6 @@ Textstilar i liten storlek:
 Storlek: 25px <br>
 Färger: Svart (#151515) <br>
 Styling: Normal <br>
-Textjustering: Höger i <vgr-page-header> men tillåts i andra justeringar också <br>
 
 
 ![heading 2](https://user-images.githubusercontent.com/35460884/86254119-ae8a5f00-bbb5-11ea-96aa-5e0142c2ddad.png)<br>
