@@ -1,0 +1,1 @@
+På den här sidan kommer vi dokumentera syftet med startsidan och vilken information som är lämplig att visa där. 
