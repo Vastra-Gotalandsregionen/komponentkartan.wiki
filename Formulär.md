@@ -1,0 +1,1 @@
+En stor del av sidorna som byggts innehåller olika formulär som användarna ska fylla i. På den här sidan kommer vi beskriva hur man kan tänka för att skapa ett tydligt formulär som känns enkelt och smidigt att fylla i. 
