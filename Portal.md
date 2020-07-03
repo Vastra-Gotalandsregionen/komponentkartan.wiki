@@ -1,0 +1,1 @@
+På den här sidan kommer Portal-konceptet förklaras och de principer som bör följas när och om det implementeras kommer att beskrivas.
