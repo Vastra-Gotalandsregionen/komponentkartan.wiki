@@ -34,10 +34,10 @@
 [Grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid)<br>
 
 # Mönster
-[Startsida](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Startsida) <br>
-[Portal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Portal) <br>
-[Sökning] (https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/S%C3%B6kning) <br>
-[Listor] (https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Listor) <br>
-[Formulär] (https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Formul%C3%A4r)<br>
+[Startsida](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Startsida)<br>
+[Portal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Portal)<br>
+[Sökning](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/S%C3%B6kning)<br>
+[Listor](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Listor)<br>
+[Formulär](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Formul%C3%A4r)<br>
 
 ***
