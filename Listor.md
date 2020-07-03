@@ -1,0 +1,1 @@
+Majoriteten av sidorna som vi byggt med komponenterna innehåller listor. På den här sidan kommer vi beskriva hur man kan tänka för att lyfta fram den viktigaste informationen så att användaren får en god överblick utan att det blir för rörigt på sidan. Vi kommer bland annat också beröra hur nya rader läggs till i listan och hur man visar antalet objekt.
