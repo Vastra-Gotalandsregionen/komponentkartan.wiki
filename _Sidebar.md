@@ -34,7 +34,7 @@
 [Grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid)<br>
 
 # Mönster
-[Startsida] <br>
+[Startsida](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Startsida) <br>
 [Portal]<br>
 [Sökning]<br>
 [Listor]<br>
