@@ -4,7 +4,7 @@ Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare 
 
 * Om du hittar en bugg som du behöver fixad för att komma vidare, släng då ett meddelande i slack-kanalen (#komponentkartan) för att visa problemet och din föreslagna lösning. 
 * Kolla om det inte är några synpunkter, gör fixen den för att komma vidare i ditt arbete.
-* Skriv en bugg om det här på github, och assigna den till dig själv. Sätt label <code>Planned</code>
+* Skriv en bugg om det här på github, och assigna den till dig själv. Sätt label <code>Planned</code> och dra in den i aktuellt projekt så vi får koll även på github om vad som ändrats.
 * Se till att din bugfix är isolerad, dvs comitta bara fixen och inte massa annat så att man lätt kan rulla tillbaka om något skulle vara problematiskt. 
 * När du checkar in glöm inte att skriva releasenotes i changeloggen.
 * Om du känner dig ovan vid att jobba i komponentkartan, ta då tag i någon av utvecklarna som jobbat mycket med kartan. Ju fler som känner sig hemma i kodbasen och kan hjälpa till desto bättre. 
