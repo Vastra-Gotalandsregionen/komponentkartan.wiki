@@ -10,10 +10,10 @@ Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare 
 * Om du känner dig ovan vid att jobba i komponentkartan, ta då tag i någon av utvecklarna som jobbat mycket med kartan. Ju fler som känner sig hemma i kodbasen och kan hjälpa till desto bättre. 
 
 ### Tekniska möten
-En timme/varannan vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys, tekniska förbättringar och andra tekniska frågor. 
+En timme/varannan vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys (för refinement), tekniska förbättringar och andra tekniska frågor. 
 
 ### UX-möten
-Två timmar/vecka deltar UX designers från respektive projekt där vi diskuterar designrelaterade frågor, vad som händer i respektive projekt, vad som kommer i respektive projekt framåt och generella mönster. 
+Två timmar/vecka deltar UX designers från respektive projekt där vi diskuterar designrelaterade frågor, vad som händer i respektive projekt, vad som kommer i respektive projekt framåt och generella mönster eller förslag på nya komponenter.
 
 Det diskuteras också eventuella nya komponenter som ska finnas i biblioteket och ser över respektive applikation om den nya komponenten behövs i biblioteket, om komponenten är systemspecifik eller om det går att uppfylla samma behov med redan befintliga komponenter.
 
