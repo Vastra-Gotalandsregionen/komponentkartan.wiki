@@ -4,10 +4,10 @@ Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare 
 
 * Om du hittar en bugg som du behöver fixad för att komma vidare, släng då ett meddelande i slack-kanalen (#komponentkartan) för att visa problemet och din föreslagna lösning. 
 * Kolla om det inte är några synpunkter, gör fixen den för att komma vidare i ditt arbete.
-* Skriv en bugg om det här på github, och assigna den till dig själv. Sätt label <code>Planned</code> och dra in den i aktuellt projekt här på  github så att man kan följa på github om vad som ändrats.
+* Skriv en bugg om det här på github, och assigna den till dig själv. Sätt label <code>Planned</code> + <code>Started</code> och dra in den i aktuellt projekt här på  github så att man kan följa på github om vad som ändrats.
 * Se till att din bugfix är isolerad, dvs comitta bara fixen och inte massa annat så att man lätt kan rulla tillbaka om något skulle vara problematiskt. 
 * När du checkar in glöm inte att skriva releasenotes i changeloggen. Samt dra din github-issue till done, samt sätt taggen <code>Ready for test</code>
-* Om du känner dig ovan vid att jobba i komponentkartan, ta då tag i någon av utvecklarna som jobbat mycket med kartan. Ju fler som känner sig hemma i kodbasen och kan hjälpa till desto bättre. 
+* Om du känner dig ovan vid att jobba i komponentkartan, ta då tag i någon av utvecklarna som jobbat mycket med kartan. Ju fler som känner sig hemma i kodbasen och kan hjälpa till desto bättre. Glöm inte heller att kika på [DoD](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/DoD) om vad man förväntas göra då man ändrar i koden.
 
 ### Tekniska möten
 En timme/varannan vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys (för refinement), tekniska förbättringar och andra tekniska frågor. 
