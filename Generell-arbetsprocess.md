@@ -11,7 +11,7 @@ Två timmar/vecka deltar UX designers från respektive projekt där vi diskutera
 Det diskuteras också eventuella nya komponenter som ska finnas i biblioteket och ser över respektive applikation om den nya komponenten behövs i biblioteket, om komponenten är systemspecifik eller om det går att uppfylla samma behov med redan befintliga komponenter.
 
 
-###Snabbfix
+### Snabbfix
 * Om du hittar en bugg som du behöver fixad för att komma vidare, släng då ett meddelande i slack-kanalen (#komponentkartan) för att visa problemet och din föreslagna lösning. 
 * Kolla om det inte är några synpunkter, gör fixen den för att komma vidare i ditt arbete.
 * Skriv en bugg om det här på github, och assigna den till dig själv. Sätt label <code>Planned</code> + <code>Started</code> och dra in den i aktuellt projekt här på  github så att man kan följa på github om vad som ändrats.
