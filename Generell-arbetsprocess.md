@@ -3,7 +3,7 @@ För att driva arbetet framåt med komponentkartan finns en struktur för att di
 Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Därför finns det dels möten att framföra nya features eller behov på. Men för att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [Snabbfix](#Snabbfix)-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna. Om du är osäker, kika på Processkartan nedan, och är du fortsatt osäker, kontakta produktägaren (Anders) på mail/slack så reder vi ut det ihop.
 
 ### Processkartan
-<TODO>
+[TODO]
 
 ### Tekniska möten
 En timme/varannan vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys (för refinement), tekniska förbättringar och andra tekniska frågor. 
