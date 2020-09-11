@@ -1,6 +1,6 @@
 För att driva arbetet framåt med komponentkartan finns en struktur för att diskutera olika typer av frågor i olika forum. Dessa tillfällen benämner vi som tekniska möten och UX-möten.
 
-Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Därför finns det dels möten att framföra nya features eller behov på. Men för att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [[Snabbfix|### Snabba fixar]]-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna.
+Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Därför finns det dels möten att framföra nya features eller behov på. Men för att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [[Snabbfix|[###Snabbfix]]-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna.
 
 ### Tekniska möten
 En timme/varannan vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys (för refinement), tekniska förbättringar och andra tekniska frågor. 
@@ -11,7 +11,7 @@ Två timmar/vecka deltar UX designers från respektive projekt där vi diskutera
 Det diskuteras också eventuella nya komponenter som ska finnas i biblioteket och ser över respektive applikation om den nya komponenten behövs i biblioteket, om komponenten är systemspecifik eller om det går att uppfylla samma behov med redan befintliga komponenter.
 
 
-### Snabbfix
+###Snabbfix
 * Om du hittar en bugg som du behöver fixad för att komma vidare, släng då ett meddelande i slack-kanalen (#komponentkartan) för att visa problemet och din föreslagna lösning. 
 * Kolla om det inte är några synpunkter, gör fixen den för att komma vidare i ditt arbete.
 * Skriv en bugg om det här på github, och assigna den till dig själv. Sätt label <code>Planned</code> + <code>Started</code> och dra in den i aktuellt projekt här på  github så att man kan följa på github om vad som ändrats.
