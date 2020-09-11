@@ -1,7 +1,7 @@
 ## NY DoD - för utvecklare
 - Det ska vara testat i både stora och lilla läget (över och under 1366 i webbläsarens bredd).
 - Det ska vara testat för minst IE, Chrome och Edge.
-- GUI’t är avstämt med UX (Johanna/Torin/Rebecca/Louise), för att hitta och hantera 
+- GUI’t är avstämt med UX (Anders/Torin/Rebecca/Louise), för att hitta och hantera 
 småförändringar.
 - Dra in master i featurebranch
 - Förändringar i koden granskas av åtminstone en annan utvecklare (parprogrammering och/eller kodganskning). Syftet är bättre kodkvalitet med avseende på buggar och förvaltningsbarhet. 
