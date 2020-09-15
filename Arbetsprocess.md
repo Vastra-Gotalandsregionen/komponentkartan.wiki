@@ -4,7 +4,7 @@ Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare 
 
 För att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [Snabbprocess](#Snabbprocess)-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna. Om du är osäker, kika på Processkartan nedan, och är du fortsatt osäker på hur du skall gå till väga, kontakta produktägaren (Anders) på mail/slack så reder vi ut det ihop.
 
-### Processkartan
+### Huvudprocess
 ![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/main_process.png)
 
 ### Tekniska möten
@@ -29,9 +29,15 @@ Se detaljerat flöde för snabbprocessen här:
 
 
 ### Detaljerad process för utvecklare
-Här beskrivs hur vi jobbar med github och vilka dokument du bör följa när du utvecklar efter en story i komponentkartan. 
+Här beskrivs hur vi jobbar med github och vilka dokument du bör följa när du utvecklar efter en story i komponentkartan. För att jobba i komponentkartan måste det finnas en story som är taggad som <code>ready-for-dev</code>
+det kan bara skapas storys med denna label igenom antingen [Huvudprocess](#Huvudprocess) eller [Snabbprocess].(#Snabbprocess)
 Länk till [DoD](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/DoD)
 ![dev_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/dev_process.png) 
+
+### Detaljerad process för granskning
+När en story är utvecklad skall produktägaren och den som skrivit storyn granska och se att det verkar enligt tänkt beteende och utseende.  
+![approval_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/approval_process.png) 
+
 
 ### Detaljerad process för testare
 Här beskrivs hur vi jobbar med github och vilka dokument du bör följa då du testar en story
