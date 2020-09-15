@@ -27,3 +27,14 @@ Det diskuteras också eventuella nya komponenter som ska finnas i biblioteket oc
 Se detaljerat flöde för snabbprocessen här: 
 ![quick_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/quick_process.png) 
 
+
+### Detaljerad process för utvecklare
+Här beskrivs hur vi jobbar med github och vilka dokument du bör följa när du utvecklar efter en story i komponentkartan. 
+Länk till [DoD](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/DoD)
+![dev_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/dev_process.png) 
+
+### Detaljerad process för testare
+Här beskrivs hur vi jobbar med github och vilka dokument du bör följa då du testar en story
+[Testguide](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Testguide)
+![test_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/test_process.png) 
+
