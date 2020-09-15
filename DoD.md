@@ -14,7 +14,7 @@ småförändringar.
 
 ### Efter test
 - Master eller en nextbranch är uppdaterad med featurebranch
-- Testare sätter taggar story <code>state: ready-for-approval</code> när story är testad OK, annars taggas den återigen till <code>state: ready-for-dev</code> och sätter tillbaka den till utvecklaren. I båda fall tas taggen <code>state: ready-for-test</code> bort.
+- Testare sätter taggar story <code>state: done</code> när story är testad OK, annars taggas den återigen till <code>state: ready-for-dev</code> och sätter tillbaka den till utvecklaren. I båda fall tas taggen <code>state: ready-for-test</code> bort.
 
 ### Release produktion DoD
 - Publicera release-paket till NPM
