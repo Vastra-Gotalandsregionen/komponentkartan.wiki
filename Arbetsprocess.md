@@ -2,7 +2,7 @@ För att driva arbetet framåt med komponentkartan finns en [Huvudprocess](#Huvu
 
 Det är viktigt att alla som använder komponentkartan (både Designer, Testare och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Det är i huvudsak på Teknik-, och Design- möten som man deltar om man vill påverka.
 
-För att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [Snabbprocess](#Snabbprocess)-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna. Om du är osäker, kika på Processkartan nedan, och är du fortsatt osäker på hur du skall gå till väga, kontakta produktägaren (Anders) på mail/slack så reder vi ut det ihop.
+För att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa, eller en ny property som behövs för att lösa ett problem) så föreslås även ett [Snabbprocess](#Snabbprocess)-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna. Om du är osäker, kika på Processkartan nedan, och är du fortsatt osäker på hur du skall gå till väga, kontakta produktägaren (Anders) på mail/slack så reder vi ut det ihop.
 
 ### Huvudprocess
 ![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/main_process.png)
