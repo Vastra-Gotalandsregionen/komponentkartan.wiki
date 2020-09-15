@@ -1,4 +1,4 @@
-## NY DoD - för utvecklare
+## DoD - för utvecklare
 - Story taggas med <code>state: ready-for-dev</code>, samt assigna dig själv till den så vi ser vem som jobbar.
 - Det ska vara testat i både stora och lilla läget (över och under 1366 i webbläsarens bredd).
 - Det ska vara testat för minst IE, Chrome och Edge.
