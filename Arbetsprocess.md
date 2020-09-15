@@ -1,4 +1,4 @@
-För att driva arbetet framåt med komponentkartan finns en struktur för att diskutera olika typer av frågor i olika forum. Dessa tillfällen benämner vi som tekniska möten och UX-möten.
+För att driva arbetet framåt med komponentkartan finns en struktur för att diskutera olika typer av frågor i olika forum. Dessa tillfällen benämner vi som Teknikmöten och Desingnmöten.
 
 Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Därför finns det möten att framföra nya features eller behov på. 
 
