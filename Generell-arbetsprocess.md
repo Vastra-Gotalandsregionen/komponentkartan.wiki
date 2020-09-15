@@ -1,6 +1,8 @@
 För att driva arbetet framåt med komponentkartan finns en struktur för att diskutera olika typer av frågor i olika forum. Dessa tillfällen benämner vi som tekniska möten och UX-möten.
 
-Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Därför finns det dels möten att framföra nya features eller behov på. Men för att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [Snabbprocess](#Snabbprocess)-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna. Om du är osäker, kika på Processkartan nedan, och är du fortsatt osäker, kontakta produktägaren (Anders) på mail/slack så reder vi ut det ihop.
+Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Därför finns det möten att framföra nya features eller behov på. 
+
+För att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [Snabbprocess](#Snabbprocess)-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna. Om du är osäker, kika på Processkartan nedan, och är du fortsatt osäker på hur du skall gå till väga, kontakta produktägaren (Anders) på mail/slack så reder vi ut det ihop.
 
 ### Processkartan
 ![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/main_process.png)
