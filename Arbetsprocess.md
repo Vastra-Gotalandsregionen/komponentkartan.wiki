@@ -1,6 +1,6 @@
 För att driva arbetet framåt med komponentkartan finns en [Huvudprocess](#Huvudprocess) med olika möten för att fatta beslut om vad som skall göras. Dessa tillfällen benämner vi som [Teknikmöten](#Teknikmöten) och [Designmöten](#Designmlten)
 
-Det är viktigt att alla som använder komponentkartan (både UX och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Det är i huvudsak på dessa möten som man deltar om man vill påverka.
+Det är viktigt att alla som använder komponentkartan (både Designer, Testare och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Det är i huvudsak på dessa möten som man deltar om man vill påverka.
 
 För att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix eller en bugg som är liten och enkel att fixa) så föreslås även ett [Snabbprocess](#Snabbprocess)-spår för att rätta saker när man jobbar i respektive projekt som använder komponenterna. Om du är osäker, kika på Processkartan nedan, och är du fortsatt osäker på hur du skall gå till väga, kontakta produktägaren (Anders) på mail/slack så reder vi ut det ihop.
 
