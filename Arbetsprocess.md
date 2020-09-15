@@ -1,4 +1,4 @@
-För att driva arbetet framåt med komponentkartan finns en [Huvudprocess](#Huvudprocess) med olika möten för att fatta beslut om vad som skall göras. Dessa tillfällen benämner vi som [Teknikmöten](#Teknikmöten) och [Designmöten](#Designmlten)
+För att driva arbetet framåt med komponentkartan finns en [Huvudprocess](#Huvudprocess) med olika möten för att fatta beslut om vad som skall göras. Dessa möten benämner vi som [Teknikmöten](#Teknikmöten) och [Designmöten](#Designmlten)
 
 Det är viktigt att alla som använder komponentkartan (både Designer, Testare och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Det är i huvudsak på Teknik-, och Design- möten som man deltar om man vill påverka.
 
