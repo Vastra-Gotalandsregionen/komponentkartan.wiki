@@ -8,7 +8,7 @@ småförändringar.
 - Förändringar i koden granskas av åtminstone en annan utvecklare (parprogrammering och/eller kodganskning). Syftet är bättre kodkvalitet med avseende på buggar och förvaltningsbarhet. 
 - Changelog är uppdaterad (changelog.md)
 - Skapare av storyn + produktägare är informerad om att det finns något att godkänna, taggen <code>state: ready-for-approval</code> sätts på storyn. När det är godkänt och verkar ok kan man påbörja testning.
-- Testare (för närvarande Hamid) är meddelad om att featurebranch är redo att testas genom att story taggas med <code>state: ready-for-test</code>
+- Testare (för närvarande Johan) är meddelad om att featurebranch är redo att testas genom att story taggas med <code>state: ready-for-test</code>
 - Ändringar gjorda i komponenter gällande API eller annat skall vara uppdaterat i dokumentationen
 - Befintliga enhetstester fungerar och underhållna vid behov (nya vid behov, irrelevanta tester rensade)
 
