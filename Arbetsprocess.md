@@ -17,7 +17,7 @@ Det diskuteras också eventuella nya komponenter som ska finnas i biblioteket oc
 
 
 ### Snabbprocess
-* Om du hittar en bugg som du behöver fixad för att komma vidare, släng då ett meddelande i slack-kanalen (#komponentkartan) för att visa problemet och din föreslagna lösning. 
+* Om du hittar en bugg eller något som du behöver få fixat för att komma vidare, släng då ett meddelande i slack-kanalen (#komponentkartan) för att visa problemet och din föreslagna lösning. 
 * Kolla om det inte är några synpunkter, gör fixen den för att komma vidare i ditt arbete.
 * Skriv en story om det här på github: 
   * Assigna den till dig själv. 
