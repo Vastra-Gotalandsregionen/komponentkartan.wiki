@@ -43,5 +43,6 @@
 [Sökning](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/S%C3%B6kning)<br>
 [Listor](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Listor)<br>
 [Formulär](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Formul%C3%A4r)<br>
+[Laddning](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Laddning) <br>
 
 ***
