@@ -1,7 +1,7 @@
 # Information
 [Start](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki) <br>
 [Arbetsprocess](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Arbetsprocess)<br>
-[Taggar och flöde på github](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Taggar-och-fl%C3%B6de-p%C3%A5-github)
+[Taggar och flöde på github](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Taggar-och-fl%C3%B6de-p%C3%A5-github)<br>
 [Releaser](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Releaser-(prelimin%C3%A4rt))<br>
 [Inspiration om designsystem](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Inspiration-om-designsystem)<br>
 
