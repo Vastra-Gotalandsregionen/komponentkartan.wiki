@@ -9,7 +9,7 @@ småförändringar.
 - Changelog är uppdaterad (changelog.md)
 - Skapare av storyn + produktägare är informerad om att det finns något att godkänna, taggen <code>state: ready-for-approval</code> sätts på storyn. När det är godkänt och verkar ok kan man påbörja testning.
 - Testare (för närvarande Johan) är meddelad om att featurebranch är redo att testas genom att story taggas med <code>state: ready-for-test</code>
-- Ändringar gjorda i komponenter gällande API eller annat skall vara uppdaterat i dokumentationen
+- Ändringar gjorda i komponenter gällande API eller annat skall vara uppdaterat i dokumentationen (https://github.com/Vastra-Gotalandsregionen/komponentkartan-demo)
 - Befintliga enhetstester fungerar och underhållna vid behov (nya vid behov, irrelevanta tester rensade)
 
 ### Efter test
