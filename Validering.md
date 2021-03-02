@@ -4,3 +4,12 @@ Validering används för fält eller grupper av interaktiva element där systeme
 
 Där det är möjligt bör man implementera inline validering så att meddelandet visas direkt efter användaren har lämnat fältet. Detta kan förstås vara olämplig om fältet t. ex söker i ett extern databas. Då borde det räcka med att validera vid anrop.
 
+Placering av meddelandet bör vara under fältet där valideringsfel uppstår.
+
+## bild
+
+Meddelandet bör vara vägledande och så kort som möjligt. Förslag till text för vanliga valideringsfel som kan uppstå:
+- “Obligatoriskt” - tomma fält som måste fyllas i
+- “Endast siffror” - där systemet förväntar sig endast siffror
+- “[antal] siffror” - då fältet förväntar sig ett bestämt antal siffror 
+
