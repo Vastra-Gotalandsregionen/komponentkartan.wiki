@@ -13,3 +13,18 @@ Meddelandet bör vara vägledande och så kort som möjligt. Förslag till text 
 - “Endast siffror” - där systemet förväntar sig endast siffror
 - “[antal] siffror” - då fältet förväntar sig ett bestämt antal siffror 
 
+Undvik där möjligt vaga formuleringar till texten som exempel nedan.
+
+## bild
+
+# Kravspecifikation
+- Ramen är 1px och färgen är #E83F3F. 
+- Valideringsramen följer storleken på respektiv komponent både innan och efter brytgräns.
+- Validering ska alltid vara kopplad till ett synligt felmeddelande
+- Validering bör användas endast på aktiva element
+
+# Tillgänglighetskrav 
+- Vid in-line validering ska felmeddelandet läsas upp av skärmläsare vid byte av fokus.
+- Vid asynchronous validering (tex ett fält kopplad till externa system) bör felmeddelandet läsas upp “on submit”. 
+
+
