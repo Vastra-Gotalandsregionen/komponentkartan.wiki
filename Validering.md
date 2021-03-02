@@ -2,9 +2,12 @@
 
 Validering används för fält eller grupper av interaktiva element där systemet förväntar sig någon inmatning eller ställer krav på formatet av det som matas in. Ett enkel exempel är ett namnfält som är obligatoriskt eller ett fält för email adress som förväntar sig innehålla “.” och “@”.
 
-Där det är möjligt bör man implementera inline validering så att meddelandet visas direkt efter användaren har lämnat fältet. Detta kan förstås vara olämplig om fältet t. ex söker i ett extern databas. Då borde det räcka med att validera vid anrop.
+Där det är möjligt bör man implementera inline validering så att meddelandet visas direkt efter användaren har lämnat fältet. Detta kan förstås vara olämplig om fältet t. ex söker i ett extern databas. Då borde det räcka med att validera on submit.
 
-Placering av meddelandet bör vara under fältet där valideringsfel uppstår.
+Valideringar har två states beroende på om elementet som skapade validerigsfelet är i fokus eller inte.
+![fokus](https://user-images.githubusercontent.com/45225935/109671792-af282a80-7b74-11eb-8a19-a45612867c41.png)
+
+I synnerhet borde ett meddelande varit kopplad till valideringen. Meddelandet ska beskriva orsaken till felet och om möjligt ge förslag på hur användaren ska åtgärda felet. Placering av meddelandet bör vara under fältet där valideringsfel uppstår.
 
 ![Validering placering](https://user-images.githubusercontent.com/45225935/109646107-09ff5900-7b58-11eb-85b5-1fba36343146.png)<br>
 
