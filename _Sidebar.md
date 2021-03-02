@@ -30,6 +30,7 @@
 [Input](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Input)<br>
 [Search results](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Search-results)<br>
 [Filter tag](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Filter-tag)<br>
+[Validering](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Validering)<br>
 
 **Layout** <br>
 [Header & header menu](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Huvud-&-Huvudmeny)<br>
