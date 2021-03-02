@@ -17,11 +17,6 @@ Undvik där möjligt vaga formuleringar till texten som exempel nedan.
 
 ![vag feltext](https://user-images.githubusercontent.com/45225935/109646202-2ef3cc00-7b58-11eb-95b6-47716b01f635.png)
 
-# Kravspecifikation
-- Ramen är 1px och färgen är #E83F3F. 
-- Valideringsramen följer storleken på respektiv komponent både innan och efter brytgräns.
-- Validering ska alltid vara kopplad till ett synligt felmeddelande
-- Validering bör användas endast på aktiva element
 
 # Tillgänglighetskrav 
 - Vid in-line validering ska felmeddelandet läsas upp av skärmläsare vid byte av fokus.
