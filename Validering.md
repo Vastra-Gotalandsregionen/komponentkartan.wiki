@@ -6,7 +6,7 @@ Där det är möjligt bör man implementera inline validering så att meddelande
 
 Placering av meddelandet bör vara under fältet där valideringsfel uppstår.
 
-![Validering placering] (https://user-images.githubusercontent.com/45225935/109645499-38c8ff80-7b57-11eb-808d-ffe0ce0da070.png)<br>
+![Validering placering](https://user-images.githubusercontent.com/45225935/109645499-38c8ff80-7b57-11eb-808d-ffe0ce0da070.png)<br>
 
 Meddelandet bör vara vägledande och så kort som möjligt. Förslag till text för vanliga valideringsfel som kan uppstå:
 - “Obligatoriskt” - tomma fält som måste fyllas i
