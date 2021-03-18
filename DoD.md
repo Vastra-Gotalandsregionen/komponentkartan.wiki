@@ -17,4 +17,16 @@ småförändringar.
 - Testare sätter taggar story <code>state: done</code> när story är testad OK, annars taggas den återigen till <code>state: ready-for-dev</code> och sätter tillbaka den till utvecklaren. I båda fall tas taggen <code>state: ready-for-test</code> bort.
 
 ### Release produktion DoD
-- Publicera release-paket till NPM
+- Publicera release-paket till NPM:
+
+1. Uppdatera versionen i projects/komponentkartan/package.json
+2. Commit och pusha med meddelande likt "Release 8.1.3"
+3. Skapa tagg med release-versionen
+4. Kör 'npm run publish-stable'
+4a. Om du inte är inloggad: Kör npm login (fråga komponentkartans utvecklare om user/pass)
+5. Gå till komponentkartan-demo-repot
+6. Uppdatera till nya komponentkartan-versionen
+7. Lägg till ändringar som ska visas på demo-sidan
+8. Commit och push
+9. Kör 'npm run release-gh'
+
