@@ -6,7 +6,7 @@ Temafärgerna används för att färgsätta applikationer som utvecklas inom Vä
 Temafärgerna finns i tre nyanser: primär, sekundär och dimmad. Den primära nyansen är tagen från den visuella profilen. Den sekundära nyansen är 70 % av den primära och den dimmade är 10 % av den primära. Dock har vissa nyanser anpassats så att intrycket blir att alla sekundära (och dimmade) nyanser har samma kulörthet.<br>
 
 Bilden nedan visar temafärgernas HEX-koder. <br>
-![temafärger-färgkoder](https://user-images.githubusercontent.com/35460884/85982437-18eca500-b9e6-11ea-8be4-ad0c5bb17b56.png)<br>
+![temafärger-färgkoder](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Theme_colors.png?raw=true)<br>
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.<br>
 ![temafärger-kontrast](https://user-images.githubusercontent.com/35460884/74524696-d6876780-4f1f-11ea-9bc9-6a75c5c4794e.png)<br>
@@ -26,7 +26,7 @@ Det finns färger som används på gränssnittselement och texter som är gemens
 * Grå, dimmad används på likande sätt som den primära grå, men den får inte användas på text.
 
 Bilden nedan visa UI-färgernas HEX-koder.
-![UI-färger koder](https://user-images.githubusercontent.com/35460884/85982570-5ea96d80-b9e6-11ea-8a02-16f73b9aeba6.png)
+![UI-färger koder](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/UI_colors.png?raw=true)
 
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
@@ -42,7 +42,7 @@ På vit bakgrund får svart, mörk grå och primär grå visas. <br>
 Utöver dekorfärgerna finns även ett antal andra varumärkesfärger i den visuella profilen; beige, grön, lime, orange, rosa, lila, röd och turkos. Varumärkesfärgerna används för att färgsätta visuella objekt som ikoner och grafer som är stödjande information. De får inte användas på interaktiva element som t.ex. knappar, då används temafärgen istället.
 
 Bilden nedan visar varumärkesfärgerna och deras HEX-koder.
-![](https://user-images.githubusercontent.com/35460884/74524694-d5563a80-4f1f-11ea-9ea1-868a65ad1290.png)
+![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Brand_colors.png?raw=true)
 
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
