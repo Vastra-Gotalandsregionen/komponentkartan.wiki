@@ -9,7 +9,7 @@ Bilden nedan visar temafärgernas HEX-koder. <br>
 ![temafärger-färgkoder](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Theme_colors.png?raw=true)<br>
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.<br>
-![temafärger-kontrast](https://user-images.githubusercontent.com/35460884/74524696-d6876780-4f1f-11ea-9bc9-6a75c5c4794e.png)<br>
+![temafärger-kontrast](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Theme_colors_contrast.png?raw=true)<br>
 
 # UI-färger
 Det finns färger som används på gränssnittselement och texter som är gemensamma för alla teman. De är utvalda för att vara i tydlig kontrast mot temafärgerna. De används på följande sätt: 
@@ -30,7 +30,7 @@ Bilden nedan visa UI-färgernas HEX-koder.
 
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
-![UI-färger kontrast](https://user-images.githubusercontent.com/35460884/85982598-6cf78980-b9e6-11ea-9b6c-b0312863e8db.png)
+![UI-färger kontrast](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/UI_colors_contrast.png?raw=true)
 
 ## Färg på text 
 Text ska ha hög läsbarhet och det är därför viktigt att textens färg har hög kontrast mot sin bakgrund. Främst används en svart färg på text, men i vissa komponenter används även vit text. Platshållartext har fått en egen kulör. Inaktiv text ha lägre kontrast och då används den primära grå färgen. 
@@ -46,5 +46,5 @@ Bilden nedan visar varumärkesfärgerna och deras HEX-koder.
 
 
 Bilden nedan visar vilka varianter av text och ikoner som får visas på dem.
-![](https://user-images.githubusercontent.com/35460884/74524688-d4250d80-4f1f-11ea-82d1-99a838eeb525.png)
+![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/Brand_Colors_contrast.png?raw=true)
 
