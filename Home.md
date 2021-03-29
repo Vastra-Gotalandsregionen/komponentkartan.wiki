@@ -1,7 +1,7 @@
 # Komponentkartan – ett designsystem för specifika applikationer framtagna inom VGR
 Designsystemet hjälper utvecklingsteam att snabbt bygga upp webbaserade system med hjälp av färdiga och kvalitetskontrollerade komponenter som hålls uppdaterade över tid.
 
-## Release, 6.0
+## Release, 8.0
 Released<br>
 
 [Mer om releaser](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Releaser-(prelimin%C3%A4rt))
@@ -24,8 +24,8 @@ Ivard<br>
 Vårdval Vårdcentral<br><br>
 
 _Under utveckling_<br>
-Vårdval Rehab<br>
 Privera<br>
+VEP<br>
 
 ## Ta kontakt
 Vid allmänna frågor angående Komponentkartan, kontakta gärna:<br>
