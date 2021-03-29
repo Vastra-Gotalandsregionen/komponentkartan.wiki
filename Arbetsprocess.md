@@ -1,4 +1,5 @@
-För att driva arbetet framåt med komponentkartan finns en [Huvudprocess](#Huvudprocess) med olika möten för att fatta beslut om vad som skall göras. Dessa möten benämner vi som [Teknikmöten](#Teknikmöten) och [Designmöten](#Designmlten)
+För att driva arbetet framåt med komponentkartan finns en [Huvudprocess](#Huvudprocess) med olika möten för att fatta beslut om vad som skall göras. Dessa möten benämner vi som [Teknikmöten](#Teknikmöten) och [Designmöten](#Designmlten).
+Möten hålls varje vecka, med Designmötet på måndagar, och Teknikmötet på fredagar. Förslag kan tas fram på båda möten. På teknikmöten kommer ofta förslag av refaktoreringskaraktär, eller nya egenskaper på komponenter eller hjälpkod som gör nyttjandet lättare. På Designmöten kommer förslag kring ny funktionalitet, visuellt utryck, som behövs för att bygga nya saker längre fram, eller återkoppling ifrån användartester.  Buggar skrivs hela tiden av testare eller designers/utvecklare och blandas in i backloggen. Teknikmötet har som huvudsyfte att synka utvecklingen om flera jobbar samtidigt, samt refina och spela stories.
 
 Det är viktigt att alla som använder komponentkartan (både Designer, Testare och Utvecklare på VGR) känner sig delaktiga och kan påverka produkten. Det är i huvudsak på Teknik-, och Design- möten som man deltar om man vill påverka.
 
@@ -8,10 +9,10 @@ För att ytterligare snabba på arbetet med småsaker (kan vara en visuell fix e
 ![](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/main_process.png)
 
 ### Teknikmöte
-En timme/varannan vecka deltar en utvecklare från varje team(Vårdvalstemet, KV och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, hur vi arbetar med branchstrategi. Under dessa möten har vi en varierande agenda blandat med genomgång av storys (för refinement), tekniska förbättringar och andra tekniska frågor. 
+En timme/vecka deltar en utvecklare från varje team (Vårdvalstemet, Köpt vård, VEP och Privera) där vi har fokus på att gå igenom och diskutera tekniska frågor som exempelvis, refaktorering, ny funktionalitet eller hur man använder komponenter i respekive projekt. Under dessa möten har vi en varierande agenda blandat med genomgång av storys (för refinement), tekniska förbättringar och andra tekniska frågor. 
 
 ### Designmöte
-En timme/vecka deltar UX designers från respektive projekt där vi diskuterar designrelaterade frågor, vad som händer i respektive projekt, vad som kommer i respektive projekt framåt och generella mönster eller förslag på nya komponenter.
+En timme/vecka deltar UX designers från respektive projekt där vi diskuterar designrelaterade frågor, vad som händer i respektive projekt, vad som kommer i respektive projekt framåt och generella mönster eller förslag på nya komponenter eller återkoppling från användartestning i respektive projekt.
 
 Det diskuteras också eventuella nya komponenter som ska finnas i biblioteket och ser över respektive applikation om den nya komponenten behövs i biblioteket, om komponenten är systemspecifik eller om det går att uppfylla samma behov med redan befintliga komponenter.
 
