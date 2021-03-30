@@ -22,7 +22,7 @@ småförändringar.
 1. Uppdatera versionen i projects/komponentkartan/package.json
 2. Commit och pusha med meddelande likt "Release 8.1.3"
 3. Skapa tagg med release-versionen
-4. Kör 'npm run publish-stable'
+4. Kör 'npm run publish-stable' eller 'npm run publish-dev' utifrån vad din story behöver
 4a. Om du inte är inloggad: Kör npm login (fråga komponentkartans utvecklare om user/pass)
 5. Gå till komponentkartan-demo-repot
 6. Uppdatera till nya komponentkartan-versionen
