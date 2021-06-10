@@ -34,7 +34,7 @@ Se detaljerat flöde för snabbprocessen här:
 
 ### Detaljerad process för utvecklare
 Här beskrivs hur vi jobbar med github och vilka dokument du bör följa när du utvecklar efter en story i komponentkartan. För att jobba i komponentkartan måste det finnas en story som är taggad som <code>ready-for-dev</code>
-det kan bara skapas storys med denna label igenom antingen [Huvudprocess](#Huvudprocess) eller [Snabbprocess].(#Snabbprocess)
+det kan bara skapas storys med denna label igenom antingen [Huvudprocess](#Huvudprocess) eller [Snabbprocess](#Snabbprocess)
 Länk till [DoD](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/DoD)
 ![dev_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/dev_process.png) 
 
