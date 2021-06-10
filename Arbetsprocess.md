@@ -39,7 +39,7 @@ Länk till [DoD](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wik
 ![dev_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/dev_process.png) 
 
 ### Detaljerad process för granskning
-När en story är utvecklad skall produktägaren och den som skrivit storyn granska och se att det verkar enligt tänkt beteende och utseende.  
+När en story är utvecklad skall **produktägaren** och **den som skrivit storyn** granska och se att det verkar enligt tänkt beteende och utseende.  
 ![approval_process](https://github.com/Vastra-Gotalandsregionen/komponentkartan/blob/master/design/approval_process.png) 
 
 
