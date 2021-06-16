@@ -2,7 +2,7 @@
 - Story taggas med <code>state: ready-for-dev</code>, samt assigna dig själv till den så vi ser vem som jobbar. Se till att storyn ligger i aktiva projektet (https://github.com/Vastra-Gotalandsregionen/komponentkartan/projects) och dra in det till i "Development in progress" kolumnen.
 - Det ska vara testat i både stora och lilla läget (över och under 1366 i webbläsarens bredd).
 - Det ska vara testat för minst IE, Chrome och Edge.
-- GUI’t är avstämt med UX (Rebecka/Torin/Rebecca/Louise), för att hitta och hantera 
+- GUI’t är avstämt med UX (Rebecka/Torin/Rebecca/Louise/Fredrik/Liza), för att hitta och hantera 
 småförändringar.
 - Dra in master i featurebranch
 - Förändringar i koden granskas av åtminstone en annan utvecklare (parprogrammering och/eller kodganskning). Syftet är bättre kodkvalitet med avseende på buggar och förvaltningsbarhet. 
