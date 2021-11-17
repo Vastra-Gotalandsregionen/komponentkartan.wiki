@@ -9,8 +9,9 @@ Under 2020 har följande preleminärdatum satt för release av major-versioner
 
 ### Version 9
 * Angular 12.0
-*
-*
+* Combobox
+* WCAG
+* Buggfixar
 
 ### Version 8
 * Angular 10.0
