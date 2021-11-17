@@ -3,8 +3,14 @@ Komponentkartan kommer släppas i major-version två till fyra gånger per år, 
 
 ## Planerade releaser
 Under 2020 har följande preleminärdatum satt för release av major-versioner
-* Version 9: Q1, 2021 (Preliminärt)<br>
 
+* Version 10: Q1, 2022 (Preliminärt)<br>
+
+
+### Version 9
+* Angular 12.0
+*
+*
 
 ### Version 8
 * Angular 10.0
