@@ -34,5 +34,3 @@ Jonas Broström (jonas.brostrom@vgregion.se)<br><br>
 Om du har förbättringsförslag kan du vända dig till Komponentkartans designråd som för tillfället består av:<br>
 Rebecka Alves-Martins (rebecka@layer10.se)<br>
 Torin Williams (torin.williams@inuse.se)<br>
-Louise Broo (louise.broo@inuse.se)<br>
-Rebecca Hallqvist (rebecca.hallqvist@inuse.se)<br>
