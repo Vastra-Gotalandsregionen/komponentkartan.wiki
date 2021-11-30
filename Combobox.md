@@ -3,3 +3,4 @@ Combobox är, precis som dess namn antyder, en kombination. Enklast sagt är det
 
 Just nu ser Combobox och Dropdown select likadana ut, vilket kan medför förvirring för användarna om en sida implementeras med en blandning av Comboboxar och Dropdown select. Därför bör man försöka hålla sig till det ena eller det andra per sida.
 
+
