@@ -3,7 +3,6 @@ När användaren scrollar neråt visas back-to-top komponenten och ger en genvä
 
 ## Acceptanskriterier
 * Back-to-top visas i nedre höger hörn
-* Back-to-top är delvis transparent
 * Back-to-top visas när användaren börjar scrolla ner på contentsidan 
 * Vid klick på back-to-top knappen så navigeras användaren till sidans topp igen och back-to-top försvinner
 * Contentdelen och menydelen scrollas separat så det är endast contentdelen som scrollar upp användaren igen. 
