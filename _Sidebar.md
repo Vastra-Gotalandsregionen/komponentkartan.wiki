@@ -24,7 +24,7 @@
 
 **Formulär** <br>
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
-[Radiobutton](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radiobutton)<br>
+[Radio group](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radio-Group)<br>
 [Dropdown Select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-Select)<br>
 [Datepicker](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Datepicker)<br>
 [Input](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Input)<br>
