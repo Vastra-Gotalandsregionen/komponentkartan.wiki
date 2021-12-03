@@ -7,10 +7,15 @@ En Action panel kan användas med fördel tex. när användaren vill lägga till
 <br>
 ![Action panel redo för inmating](https://user-images.githubusercontent.com/45225935/144607324-f7d4a7e1-bc62-4301-bb25-1a092ebde6da.png)
 <br>
+<br>
+
 
 I fall där det saknas direkt visuell feedback för användaren om att deras handling lyckades, ska Action panelen visa ett "success [notification](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Notification-(under-utveckling))" som i följande exempeln.
 <br>
+<br>
+<br>
 ![Frame 3](https://user-images.githubusercontent.com/45225935/144607340-944e8bdd-7294-4be1-a9f4-b9225d3aed5f.png)
+<br>
 <br>
 
 ## Kravspecifikation
