@@ -1,7 +1,7 @@
 ## Användningsområden
 En Action panel är en container som kan öppnas eller stängas på en sida, oftast på grund av att användaren har interagerat med en annan komponent (button, checkbox, osv.). Action panelen är deklarativt och innehållet är valfritt, men som namnet antyder är tanken att den ska användas till att fånga användarens uppmärksamhet till en eller flera actions som den kan välja att genomföra. Om dessa actions är kritiska/obligatoriska rekommenderas istället att använda en [Modal dialog](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal-dialog)
 
-En Action panel kan användas med fördel tex. när användaren vill lägga till en rad i en [grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid). 
+En Action panel kan användas med fördel tex. när användaren vill lägga till en rad i en [grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid). Rekommendation är att Action panelen ska öppnas direkt över den tillhörande gridden. 
 <br>
 <br>
 <br>
@@ -10,7 +10,7 @@ En Action panel kan användas med fördel tex. när användaren vill lägga till
 <br>
 
 
-I fall där det saknas direkt visuell feedback för användaren om att deras handling lyckades, ska Action panelen visa ett "success [notification](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Notification-(under-utveckling))" som i följande exempeln.
+I fall där det saknas direkt visuell feedback för användaren om att deras handling lyckades, ska Action panelen visa ett "success [notification](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Notification-(under-utveckling))" som i följande exempeln. Implementatören kan sedan bestämma utifrån kontext om panelen ska persistera tills användaren aktivt stänger den, eller om den ska försvinna så fort användaren navigerar bort eller att fokus flyttas.   
 <br>
 <br>
 <br>
