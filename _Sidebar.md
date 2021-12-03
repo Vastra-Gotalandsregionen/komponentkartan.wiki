@@ -35,7 +35,7 @@
 **Layout** <br>
 [Header & header menu](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Huvud-&-Huvudmeny)<br>
 [Meny (pågående)](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Meny-P%C3%85G%C3%85ENDE) <br>
-[Modal](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal)<br>
+[Modal dialog](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Modal-dialog)<br>
 [Grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid)<br>
 
 # Mönster
