@@ -3,7 +3,7 @@ En Action panel är en container som kan öppnas eller stängas på en sida, oft
 
 En Action panel kan användas med fördel tex. när användaren vill lägga till en rad i en [grid](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Grid). 
 
-[Action panel redo för inmating](https://user-images.githubusercontent.com/45225935/144607324-f7d4a7e1-bc62-4301-bb25-
+![Action panel redo för inmating](https://user-images.githubusercontent.com/45225935/144607324-f7d4a7e1-bc62-4301-bb25-
 
 ## Kravspecifikation
 - Action panelen har en bred på 1100px under brytgränsen och 1170 över brytgränsen.
