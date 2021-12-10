@@ -24,12 +24,13 @@
 
 **Formulär** <br>
 [Checkbox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Checkbox)<br>
-[Radio group](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radio-Group)<br>
-[Dropdown Select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-Select)<br>
+[Combobox](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Combobox)<br>
 [Datepicker](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Datepicker)<br>
-[Input](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Input)<br>
-[Search results](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Search-results)<br>
+[Dropdown Select](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Dropdown-Select)<br>
 [Filter tag](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Filter-tag)<br>
+[Input](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Input)<br>
+[Radio group](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Radio-Group)<br>
+[Search results](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Search-results)<br>
 [Validering](https://github.com/Vastra-Gotalandsregionen/komponentkartan/wiki/Validering)<br>
 
 **Layout** <br>
